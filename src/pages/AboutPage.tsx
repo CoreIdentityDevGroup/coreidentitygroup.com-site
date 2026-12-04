@@ -15,17 +15,15 @@ export function AboutPage() {
     <div className="space-y-10">
       <Helmet>
         <title>About | CoreIdentity</title>
-        <meta name="description" content="Learn how CoreIdentity connects Trust Infrastructure, executive AI governance, and autonomous execution while preserving institutional control." />
+        <meta name="description" content="See how CoreIdentity combines executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution." />
       </Helmet>
 
       {/* Header */}
       <div className="space-y-3">
-        <Eyebrow>COREIDENTITY DEVELOPMENT GROUP</Eyebrow>
+        <Eyebrow>COREIDENTITY</Eyebrow>
         <PageTitle>About Us</PageTitle>
         <p className="text-white/70 max-w-3xl leading-relaxed">
-          CoreIdentity Development Group Inc. is the architect of the Governance Ecosystem for the
-          Autonomous Era. We build the Trust Infrastructure that enables institutions to embrace
-          autonomous execution while preserving authority, accountability, trust, and control.
+          CoreIdentity builds AI workforces that operate within the authority institutions grant. We bring executive advisory, workforce design, and Trust Infrastructure for Autonomous Execution together so institutions can delegate work without surrendering control.
         </p>
       </div>
 
@@ -34,8 +32,7 @@ export function AboutPage() {
         <SectionTitle>Our Mission</SectionTitle>
         <Card>
           <p className="text-white/85 leading-relaxed">
-            Our mission is to establish Trust Infrastructure as foundational infrastructure for the
-            Autonomous Era—enabling institutions worldwide to increase autonomy without surrendering control.
+            Our mission is to help institutions put autonomous agents to work while keeping people accountable for what agents are allowed to do and what they actually do.
           </p>
         </Card>
       </section>
@@ -56,7 +53,7 @@ export function AboutPage() {
         <SectionTitle>How We Work</SectionTitle>
         <Card>
           <p className="text-white/75 leading-relaxed">
-            CoreIdentity brings executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution together. Our advisory work helps leaders decide what they can delegate. Our technology puts those decisions into practice in the workflows they choose to govern.
+            We start with the workflow and its business objective. Then we determine what an agent can do, what needs human approval, and what evidence will establish the outcome. Implementation depends on the system connections and controls validated for that workflow.
           </p>
         </Card>
       </section>
@@ -66,10 +63,7 @@ export function AboutPage() {
         <SectionTitle>Autonomous Operations</SectionTitle>
         <Card>
           <p className="text-white/75 leading-relaxed">
-            CoreIdentity applies its governance principles to autonomous operations: authority,
-            policy, identity, execution boundaries, evidence, and accountability remain connected
-            throughout the execution lifecycle. This operating discipline informs how we design
-            Trust Infrastructure for institutional environments.
+            Our internal agent workflows inform how we design for enterprise use. An internal test or demonstration is not evidence that a customer workflow is live or that the same controls apply to every system.
           </p>
         </Card>
       </section>

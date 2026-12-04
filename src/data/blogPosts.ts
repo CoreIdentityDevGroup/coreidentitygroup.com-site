@@ -16,7 +16,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Why large-scale autonomous AI adoption creates an urgent need for institutional authority, governance infrastructure, and accountability.",
     title: "Deployed at Scale, Ungoverned by Design",
     date: "2026-05-17",
-    author: "Todd Morgan, Founder & CEO, CoreIdentity Development Group",
+    author: "Todd Morgan, Founder & CEO, CoreIdentity",
     excerpt:
       "In the same week, a sovereign nation announced it would run half its government on autonomous AI agents, and a major publicly-traded company cut 14% of its workforce to replace those roles with AI agent fleets. Neither commitment comes with governance infrastructure. Here is why that matters — and what changes when regulators catch up.",
     content: `
@@ -190,7 +190,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Explore the governance challenges of enterprise AI agents and the need for stronger authority, oversight, and execution controls.",
     title: "77% of IT Managers Say AI Agents Are Out of Control. Here's What That Means.",
     date: "2026-04-28",
-    author: "Todd Morgan, Founder & CEO, CoreIdentity Development Group",
+    author: "Todd Morgan, Founder & CEO, CoreIdentity",
     excerpt:
       "New data from the Cloud Security Alliance, Monte Carlo, Deloitte, and Grant Thornton paints a clear picture: enterprises are deploying AI agents faster than they can govern them. Here is what the numbers mean — and what happens when the first enforcement action arrives.",
     content: `
@@ -332,7 +332,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "A CoreIdentity perspective on post-quantum cryptography, software assurance, and the security foundations of autonomous AI governance.",
     title: "We Found Our Own Quantum Vulnerability — Here's How We Closed It in 24 Hours",
     date: "2026-04-26",
-    author: "Todd Morgan, Founder & CEO, CoreIdentity Development Group",
+    author: "Todd Morgan, Founder & CEO, CoreIdentity",
     excerpt:
       "On April 26, 2026 at 13:01 UTC, CoreIdentity completed the retirement of ECDSA P-256 from its active signing path and replaced it with three NIST-standardized post-quantum algorithms. Here is the full account of what we found, why it mattered, and what we did about it.",
     content: `
@@ -495,7 +495,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Explore how formal reasoning can connect governance policies, execution boundaries, and verification in enterprise AI.",
     title: "Formal Governance Reasoning for Enterprise AI: Why Policy Verification Must Happen Before Execution",
     date: "2026-05-08",
-    author: "Todd Morgan, Founder & CEO, CoreIdentity Development Group",
+    author: "Todd Morgan, Founder & CEO, CoreIdentity",
     excerpt:
       "Deploying AI agents without formal policy verification is the enterprise equivalent of shipping code without a type system. This whitepaper introduces the Formal Governance Reasoning Engine (FGRE) — a Z3-backed solver that proves policy consistency, checks named governance invariants, and detects privilege escalation paths before any agent action is authorized.",
     content: `
@@ -665,7 +665,7 @@ export const blogPosts: BlogPost[] = [
     seoDescription: "Explore the role of cryptographic identity, signed evidence, and verification in accountable autonomous AI execution.",
     title: "The Cryptographic Floor Beneath AI Governance: Why \'Quantum-Safe\' Isn\'t What Most Platforms Think It Is",
     date: "2026-06-26",
-    author: "Todd Morgan, Founder & CEO, CoreIdentity Development Group",
+    author: "Todd Morgan, Founder & CEO, CoreIdentity",
     excerpt: "In 2024, NIST finalized the first three post-quantum cryptography standards. The significance for AI governance has been largely missed — including by many platforms now marketing themselves as quantum-safe. Most have migrated one thing: data in transit. For autonomous AI governance, that is the least important of the three dimensions that matter — and the one least exposed to the actual threat.",
     content: `
 <p>In 2024, NIST finalized the first three post-quantum cryptography standards: FIPS 203, FIPS 204, and FIPS 205. The significance for AI governance has been largely missed — including by many of the platforms now marketing themselves as "quantum-safe."</p>

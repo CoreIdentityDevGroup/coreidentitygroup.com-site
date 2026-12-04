@@ -61,11 +61,11 @@ export function Header() {
             const isOpen = desktopOpen === group.label;
             const isActive = group.items.some((item) => pathname === item.to || pathname.startsWith(`${item.to}/`));
             return (
-              <div className="cidg-nav-dropdown" data-nav-group={group.label.toLowerCase()} key={group.label} onMouseEnter={() => setDesktopOpen(group.label)} onMouseLeave={() => setDesktopOpen(null)}>
-                <button type="button" className={isActive ? "is-active" : ""} aria-expanded={isOpen} aria-controls={`nav-${group.label.toLowerCase()}`} onClick={() => setDesktopOpen(group.label)}>
+              <div className="cidg-nav-dropdown" data-nav-group={group.label.toLowerCase().replace(/\s+/g, "-")} key={group.label} onMouseEnter={() => setDesktopOpen(group.label)} onMouseLeave={() => setDesktopOpen(null)}>
+                <button type="button" className={isActive ? "is-active" : ""} aria-expanded={isOpen} aria-controls={`nav-${group.label.toLowerCase().replace(/\s+/g, "-")}`} onClick={() => setDesktopOpen(group.label)}>
                   {group.label}<span aria-hidden="true">⌄</span>
                 </button>
-                <div id={`nav-${group.label.toLowerCase()}`} className={`cidg-nav-dropdown-panel ${group.columns === 2 ? "has-two-columns" : ""}`} hidden={!isOpen}>
+                <div id={`nav-${group.label.toLowerCase().replace(/\s+/g, "-")}`} className={`cidg-nav-dropdown-panel ${group.columns === 2 ? "has-two-columns" : ""}`} hidden={!isOpen}>
                   {group.items.map((item) => <Link key={item.to} to={item.to}>{item.label}</Link>)}
                 </div>
               </div>
@@ -83,7 +83,7 @@ export function Header() {
         <div className="cidg-platinum-menu-inner">
           {NAVIGATION_GROUPS.map((group) => {
             const isOpen = mobileGroupOpen === group.label;
-            const panelId = `mobile-nav-${group.label.toLowerCase()}`;
+            const panelId = `mobile-nav-${group.label.toLowerCase().replace(/\s+/g, "-")}`;
             return (
               <section key={group.label} className="cidg-platinum-menu-group">
                 <button type="button" className="cidg-platinum-menu-group-button" aria-expanded={isOpen} aria-controls={panelId} onClick={() => setMobileGroupOpen(isOpen ? null : group.label)}>

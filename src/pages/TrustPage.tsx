@@ -6,7 +6,7 @@ export function TrustPage() {
   return (
     <div className="cidg-framework-page cidg-framework-expanded">
       <Helmet>
-        <title>Institutional Trust | CoreIdentity Development Group</title>
+        <title>Institutional Trust | CoreIdentity</title>
         <meta name="description" content="Institutional Trust connects authority, evidence, and accountability to verifiable confidence in governed autonomous execution." />
       </Helmet>
 
@@ -15,7 +15,7 @@ export function TrustPage() {
         <h1>Institutional Trust</h1>
         <p className="cidg-framework-lead">Trust is not assumed. It is established through evidence.</p>
         <p className="cidg-framework-support">Autonomous systems should not be trusted merely because they perform successfully.</p>
-        <p className="cidg-framework-support">Institutional Trust is the Trust Infrastructure function that establishes verifiable confidence that authority, control, oversight, and accountability are maintained throughout governed execution.</p>
+        <p className="cidg-framework-support">Institutional Trust is the function of Trust Infrastructure for Autonomous Execution that establishes verifiable confidence that authority, control, oversight, and accountability are maintained throughout governed execution.</p>
       </section>
 
       <section className="cidg-framework-architecture">

@@ -51,7 +51,7 @@ export function TrustInfrastructurePage() {
         <h2>Trust Infrastructure operates through four interconnected institutional functions.</h2>
         <p><strong>Institutional Intelligence</strong> — Establishes institutional context, identity, policy, obligations, risk, and operational awareness.</p>
         <p><strong>Governance</strong> — Establishes authority, determines policy, sets boundaries, and governs autonomous execution.</p>
-        <p><strong>Institutional Assurance</strong> — Continuously verifies compliance, control, and performance so execution remains authorized and within institutional requirements.</p>
+        <p><strong>Institutional Assurance</strong> — Evaluates control and performance evidence so the institution can review whether a governed workflow remains within its approved scope.</p>
         <p><strong>Institutional Trust</strong> — Establishes verifiable confidence that authority, control, oversight, and accountability are maintained throughout governed execution.</p>
         <p className="cidg-framework-kicker">Designed around institutional control</p>
         <h2>Trust Infrastructure establishes governance behavior, not a catalog of components.</h2>
@@ -63,6 +63,11 @@ export function TrustInfrastructurePage() {
           <div><dt>Evidence</dt><dd>Preserve attributable evidence of material actions.</dd></div>
           <div><dt>Accountability</dt><dd>Maintain the connection between autonomous execution and responsible institutional authority.</dd></div>
         </dl>
+      </section>
+
+      <section className="cidg-framework-behaviors">
+        <h2>An authorization decision is not proof of an outcome.</h2>
+        <p>On a supported path, the authorization decision records whether the agent was allowed to act. The tool response records what the tool reported. If the connected system can independently confirm the result, that confirmation is captured separately. If it cannot, the outcome remains unverified.</p>
       </section>
 
       <section className="cidg-framework-next">

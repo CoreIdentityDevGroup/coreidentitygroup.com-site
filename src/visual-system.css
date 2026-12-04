@@ -100,7 +100,7 @@
 #main-content .cidg-framework-hero h1{margin:0 0 1.25rem}
 
 /* Keep wide desktop menus within the viewport. */
-.cidg-nav-dropdown[data-nav-group="capabilities"] .cidg-nav-dropdown-panel,.cidg-nav-dropdown[data-nav-group="markets"] .cidg-nav-dropdown-panel{left:auto;right:0;transform:none}
+.cidg-nav-dropdown[data-nav-group="resources"] .cidg-nav-dropdown-panel,.cidg-nav-dropdown[data-nav-group="company"] .cidg-nav-dropdown-panel{left:auto;right:0;transform:none}
 /* Four navigation groups plus the brand column. */
 @media(min-width:1081px){.cidg-platinum-footer-grid{grid-template-columns:minmax(230px,1.4fr) repeat(4,minmax(130px,1fr))}}
 
@@ -153,3 +153,11 @@
 .cidg-brand-pillars dd{margin:0;color:#485568;font-size:1rem;line-height:1.65}
 .cidg-brand-close{max-width:68ch;margin:0;color:#172234;line-height:1.6}
 @media(max-width:760px){.cidg-brand-pillars{grid-template-columns:1fr;gap:.8rem}.cidg-brand-pillars>div{padding:1.1rem}}
+
+/* Compact review version of the homepage. */
+.cidg-brand-workflow{scroll-margin-top:7rem}
+.cidg-workflow-steps{list-style:none}
+.cidg-workflow-steps>li{min-width:0;padding:1.5rem;background:#fff;border:1px solid #dce1e7;border-radius:12px}
+.cidg-workflow-steps h3{margin:.5rem 0;color:#172234;font-size:1.25rem}
+.cidg-workflow-steps p:not(.cidg-platinum-kicker){margin:0;color:#485568;line-height:1.65}
+@media(max-width:760px){.cidg-workflow-steps>li{padding:1.1rem}}

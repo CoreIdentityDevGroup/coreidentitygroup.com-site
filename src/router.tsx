@@ -9,7 +9,6 @@ import NotFound from "./components/NotFound";
 import HomePage from "./pages/HomePage";
 import { PortfolioPage } from "./pages/PortfolioPage";
 import { SmartNationAIPage } from "./pages/SmartNationAIPage";
-import { CoreIdentityAdvisoryGroupPage } from "./pages/CoreIdentityAdvisoryGroupPage";
 import { FoundersPage } from "./pages/FoundersPage";
 import { PrivacyPage } from "./pages/PrivacyPage";
 import { TermsPage } from "./pages/TermsPage";

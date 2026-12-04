@@ -12,19 +12,19 @@ const LAYERS: LayerEntry[] = [
     id: "execution-integrity",
     to: "/execution-integrity",
     title: "Execution Integrity",
-    body: "Every consequential action is provably attributable to a verified identity, at the moment it happens — not reconstructed after an incident.",
+    body: "Connect actions on governed paths to the agent, its authority, and the evidence available for the outcome.",
   },
   {
     id: "verification-at-scale",
     to: "/verification-at-scale",
     title: "Verification at Scale",
-    body: "Policy is proven correct before it ever activates, and enforced identically across every agent, every time — no drift, no exceptions.",
+    body: "Test specified policy behavior before activation and evaluate supported requests against current authority at runtime.",
   },
   {
     id: "sovereign-assurance",
     to: "/sovereign-assurance",
     title: "Sovereign Assurance",
-    body: "Authority stays accountable as it is delegated across a fleet — traceable end to end, and contained the moment a link drifts or breaks.",
+    body: "Trace scoped delegations and define where a supported workflow must deny, hold, or escalate.",
   },
 ];
 
@@ -34,12 +34,12 @@ const PRODUCTS: Product[] = [
     name: "SmartNation AI",
     tag: "Governed digital labor",
     href: "/smartnation-ai",
-    body: "Pre-built, compliance-ready digital labor deployed under full CoreIdentity enforcement from day one — every agent carries a governance profile and an audit trail across industry verticals.",
+    body: "A catalog of workforce capabilities and building blocks for designing governed workflows. Catalog entries do not establish production deployment, measured results, or certification.",
   },
   {
     name: "CoreG PCM",
     tag: "Private capital markets",
-    body: "A live deployment governing agentic workflows for a private capital markets platform — deal intake, asset pipeline, and compliance screening, where a single unauthorized agent action carries regulatory and fiduciary consequence.",
+    body: "Prior private capital markets work illustrates governed deal intake, asset pipeline, and compliance-screening workflows. This describes the scope of that work, not current production availability.",
   },
 ];
 
@@ -56,16 +56,13 @@ export function PortfolioPage() {
 
       <section className="pt-4 md:pt-8">
         <div className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">
-          CoreIdentity Development Group
+          CoreIdentity
         </div>
         <h1 className="mt-4 font-serif text-display-xl tracking-tight text-ink md:text-display-2xl">
           Portfolio
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-ink-secondary md:text-xl">
-          CoreIdentity builds and operates institutional trust infrastructure for autonomous systems.
-          The portfolio is organized in two tiers: the governance substrate itself — the integrated architecture of
-          progressive assurance — and the commercial products that demonstrate that substrate at work
-          in market.
+          CoreIdentity brings executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution together. Explore the architecture, workforce capabilities, and examples of how they apply to specific workflows.
         </p>
       </section>
 
@@ -73,8 +70,8 @@ export function PortfolioPage() {
       <section>
         <SectionHead
           eyebrow="Primary positioning"
-          title="Governance Infrastructure"
-          intro="The four-layer assurance model. Each layer adds a guarantee on the one beneath it, and the platform deep-dive ties them together."
+          title="Trust Infrastructure for Autonomous Execution"
+          intro="Three views of execution assurance. The architecture overview shows how these controls work together on governed paths."
         />
         <div className="grid gap-4 md:grid-cols-2">
           {LAYERS.map((l, index) => (
@@ -104,9 +101,9 @@ export function PortfolioPage() {
       {/* 2 — Commercial Products */}
       <section>
         <SectionHead
-          eyebrow="Capability proof — not primary positioning"
-          title="Commercial Products"
-          intro="Market-facing offerings that demonstrate the governance substrate in commercial use. They are evidence of capability, not the institutional positioning."
+          eyebrow="Workforce and use cases"
+          title="Portfolio Examples"
+          intro="Workforce capabilities and examples that show where the architecture applies. Deployment scope and evidence are specific to each engagement."
         />
         <div className="grid gap-4 md:grid-cols-2">
           {PRODUCTS.map((p) => (
@@ -131,7 +128,7 @@ export function PortfolioPage() {
                 )
               ) : (
                 <span className="mt-4 inline-flex items-center gap-2 text-xs text-ink-muted">
-                  <span className="h-1.5 w-1.5 rounded-full bg-accent" /> Live deployment
+                  <span className="h-1.5 w-1.5 rounded-full bg-accent" /> Prior work
                 </span>
               )}
             </div>

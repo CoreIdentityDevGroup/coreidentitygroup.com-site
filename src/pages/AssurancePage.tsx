@@ -6,15 +6,15 @@ export function AssurancePage() {
   return (
     <div className="cidg-framework-page cidg-framework-expanded">
       <Helmet>
-        <title>Institutional Assurance | CoreIdentity Development Group</title>
-        <meta name="description" content="Institutional Assurance continuously verifies compliance, control, and performance so autonomous execution remains authorized and within institutional requirements." />
+        <title>Institutional Assurance | CoreIdentity</title>
+        <meta name="description" content="Institutional Assurance helps organizations assess control effectiveness and review evidence for governed AI work." />
       </Helmet>
 
       <section className="cidg-framework-hero">
         <p className="cidg-framework-kicker">Demonstrable governance</p>
         <h1>Institutional Assurance</h1>
         <p className="cidg-framework-lead">Governance must be demonstrable, not assumed.</p>
-        <p className="cidg-framework-support">Institutional Assurance is the Trust Infrastructure function that continuously verifies compliance, control, and performance so autonomous execution remains authorized and within institutional requirements.</p>
+        <p className="cidg-framework-support">Institutional Assurance is the evidence and review function of Trust Infrastructure for Autonomous Execution. It helps teams assess whether controls worked as intended on the workflows they can observe.</p>
       </section>
 
       <section className="cidg-framework-architecture cidg-framework-architecture--assurance">
@@ -30,7 +30,7 @@ export function AssurancePage() {
         <p className="cidg-framework-kicker">Regulatory & Standards Mapping</p>
         <h2>Applicable obligations must remain connected to operational governance.</h2>
         <p>CoreIdentity&apos;s Governance Ecosystem is designed to support operation within regulated and mission-critical environments. Governance controls can be mapped to applicable regulatory, risk, security, privacy, and AI governance frameworks, with those mappings maintained as requirements evolve.</p>
-        <p>CoreIdentity applies the standards and regulatory requirements relevant to each institutional environment so that autonomous execution can be governed, verified, evidenced, and controlled in accordance with the organization&apos;s applicable obligations.</p>
+        <p>In an engagement, CoreIdentity helps identify applicable requirements and connect them to workflow controls, review steps, and evidence. The organization remains responsible for determining and meeting its own obligations.</p>
         <p className="cidg-framework-qualification">Where formal certification, independent assessment, or jurisdiction-specific conformity is required, those requirements are addressed through the applicable assurance and deployment model. Architectural support or framework mapping is not represented as independent certification.</p>
       </section>
 
@@ -64,7 +64,7 @@ export function AssurancePage() {
           <div><dt>Control effectiveness</dt><dd>Evaluate whether required governance mechanisms operated as intended.</dd></div>
           <div><dt>Assurance readiness</dt><dd>Organize relevant evidence for internal review, audit, regulatory examination, or independent assessment where applicable.</dd></div>
         </dl>
-        <p className="cidg-framework-evidence-note">Final declarative capability claims remain subject to technical evidence validation before publication as independently demonstrated capabilities.</p>
+        <p className="cidg-framework-evidence-note">The evidence available depends on the integration. A tool response alone does not establish the outcome in the destination system.</p>
       </section>
 
       <section className="cidg-framework-callout">

@@ -6,7 +6,7 @@ export function IntelligencePage() {
   return (
     <div className="cidg-framework-page cidg-framework-expanded">
       <Helmet>
-        <title>Institutional Intelligence | CoreIdentity Development Group</title>
+        <title>Institutional Intelligence | CoreIdentity</title>
         <meta name="description" content="Institutional Intelligence connects identity, policy, risk, and operational context to governed autonomous execution." />
       </Helmet>
 
@@ -15,7 +15,7 @@ export function IntelligencePage() {
         <h1>Institutional Intelligence</h1>
         <p className="cidg-framework-lead">Governed understanding for autonomous execution.</p>
         <p className="cidg-framework-support">Autonomous execution produces enormous quantities of activity, signals, decisions, interactions, and evidence. Visibility alone is insufficient.</p>
-        <p className="cidg-framework-support">Institutional Intelligence is the Trust Infrastructure function that establishes institutional context, identity, policy, obligations, risk, and operational awareness.</p>
+        <p className="cidg-framework-support">Institutional Intelligence is the context function of Trust Infrastructure for Autonomous Execution. It brings together relevant identity, policy, obligations, risk, and operational information for a governed workflow.</p>
       </section>
 
       <section className="cidg-framework-statement">

@@ -14,8 +14,7 @@ export default function Footer() {
           </Link>
 
           <p>
-            Establishing the Trust Infrastructure that enables institutions to
-            safely delegate autonomous execution while ensuring they remain in control.
+            Governed AI Operations, backed by Trust Infrastructure for Autonomous Execution. Your agents work within the authority you grant.
           </p>
         </div>
 
@@ -30,7 +29,7 @@ export default function Footer() {
       </div>
 
       <div className="cidg-platinum-footer-legal">
-        <span>© {new Date().getFullYear()} CoreIdentity Development Group</span>
+        <span>© {new Date().getFullYear()} CoreIdentity Development Group Inc.</span>
         <span>
           <Link to="/privacy">Privacy</Link>
           <Link to="/terms">Terms</Link>

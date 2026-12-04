@@ -8,32 +8,32 @@
     "description": "Explore Trust Infrastructure for establishing, delegating, constraining, and verifying institutional authority throughout autonomous execution."
   },
   "/governance-ecosystem": {
-    "title": "The Governance Ecosystem | CoreIdentity Development Group",
-    "description": "The CoreIdentity Governance Ecosystem: Trust Infrastructure, Autonomous Execution Governance, and the Institutional Chain of Legitimacy operating as one institutional system."
+    "title": "The Governance Ecosystem | CoreIdentity",
+    "description": "How Trust Infrastructure for Autonomous Execution, Autonomous Execution Governance, and the Institutional Chain of Legitimacy support Governed AI Operations."
   },
   "/intelligence": {
-    "title": "Institutional Intelligence | CoreIdentity Development Group",
+    "title": "Institutional Intelligence | CoreIdentity",
     "description": "Institutional Intelligence connects identity, policy, risk, and operational context to governed autonomous execution."
   },
   "/assurance": {
-    "title": "Institutional Assurance | CoreIdentity Development Group",
-    "description": "Institutional Assurance continuously verifies compliance, control, and performance so autonomous execution remains authorized and within institutional requirements."
+    "title": "Institutional Assurance | CoreIdentity",
+    "description": "Institutional Assurance helps organizations assess control effectiveness and review evidence for governed AI work."
   },
   "/trust": {
-    "title": "Institutional Trust | CoreIdentity Development Group",
+    "title": "Institutional Trust | CoreIdentity",
     "description": "Institutional Trust connects authority, evidence, and accountability to verifiable confidence in governed autonomous execution."
   },
   "/execution-integrity": {
     "title": "Execution Integrity | CoreIdentity",
-    "description": "Execution Integrity is the assurance that every autonomous action is provably attributable — to a verified identity, at the moment it happens."
+    "description": "Execution Integrity links supported agent actions to the requesting identity, current authority, and available outcome evidence."
   },
   "/verification-at-scale": {
     "title": "Verification at Scale | CoreIdentity",
-    "description": "Verification at Scale proves governance policy is correct before it activates, and enforces it identically across every agent, every time."
+    "description": "Verification at Scale tests specified policy behavior and checks authorization on supported execution paths."
   },
   "/sovereign-assurance": {
     "title": "Sovereign Assurance | CoreIdentity",
-    "description": "Sovereign Assurance keeps authority accountable as it is delegated across a fleet of autonomous agents — tracing lineage and containing compromise before it spreads."
+    "description": "Sovereign Assurance describes how authority and accountability are traced across governed multi-agent workflows."
   },
   "/platform": {
     "title": "Platform Architecture | CoreIdentity",
@@ -45,7 +45,7 @@
   },
   "/smartnation-ai": {
     "title": "SmartNation AI — Workforce Intelligence | CoreIdentity",
-    "description": "Explore workforce capabilities and compose versioned Workforce Packs for Governed Autonomous Transformation."
+    "description": "Explore SmartNation AI workforce capabilities and versioned Workforce Packs for CoreIdentity’s Governed AI Operations."
   },
   "/advisory": {
     "title": "AI Governance Advisory | CoreIdentity",
@@ -84,8 +84,8 @@
     "description": "Start with the governance problem and discuss your institution's AI governance requirements with CoreIdentity."
   },
   "/founders": {
-    "title": "Founder's Brief | CoreIdentity",
-    "description": "Internal CoreIdentity founder briefing."
+    "title": "Founder & Leadership | CoreIdentity",
+    "description": "Meet the leadership behind CoreIdentity and learn why we build governed AI operations."
   },
   "/privacy": {
     "title": "Privacy Policy | CoreIdentity",
@@ -101,83 +101,83 @@
   },
   "/faq": {
     "title": "Frequently Asked Questions | CoreIdentity",
-    "description": "Answers about CoreIdentity, provable AI decision governance, fail-closed enforcement, and post-quantum hardening."
+    "description": "Answers about Governed AI Operations, delegated authority, what CoreIdentity can enforce, and how outcomes are verified."
   },
   "/leadership": {
     "title": "Leadership | CoreIdentity",
-    "description": "Todd Morgan leads CoreIdentity as Founder and CEO, establishing Trust Infrastructure and the Governance Ecosystem for the Autonomous Era."
+    "description": "Todd Morgan leads CoreIdentity as Founder and CEO, developing Governed AI Operations and Trust Infrastructure for Autonomous Execution."
   },
   "/about": {
     "title": "About | CoreIdentity",
-    "description": "Learn how CoreIdentity connects Trust Infrastructure, executive AI governance, and autonomous execution while preserving institutional control."
+    "description": "See how CoreIdentity combines executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution."
   },
   "/contact": {
     "title": "Contact | CoreIdentity",
     "description": "Contact CoreIdentity to discuss Trust Infrastructure, governed autonomous execution, institutional advisory services, strategic partnerships, or deployment pathways."
   },
   "/blog": {
-    "title": "Blog — CoreIdentity Development Group",
-    "description": "Insights on provable AI decision governance, post-quantum cryptography, and enterprise AI operations from CoreIdentity Development Group."
+    "title": "Insights | CoreIdentity",
+    "description": "CoreIdentity perspectives on governed AI operations, execution evidence, and post-quantum security."
   },
   "/governance/regulated": {
     "title": "Regulated Industries AI Governance | CoreIdentity",
-    "description": "Explore AI governance requirements for regulated institutions, including delegated authority, oversight, execution controls, and evidence."
+    "description": "Explore governed AI workflow examples for organizations that operate under privacy, security, and industry requirements."
   },
   "/governance/healthcare": {
     "title": "Healthcare AI Governance | CoreIdentity",
-    "description": "CoreIdentity enforces HIPAA-grade access, attribution, and audit across every clinical and administrative AI agent — aligned to HIPAA, FDA, CMS, and the 21st Century Cures Act."
+    "description": "Delegate healthcare operations without delegating clinical judgment. See how a scoped, governed AI workflow could work for Healthcare."
   },
   "/governance/bfsi": {
-    "title": "BFSI AI Governance | CoreIdentity",
-    "description": "Explore autonomous AI governance for banking, financial services, and insurance, with institutional authority, oversight, and accountability."
+    "title": "Banking & Financial Services AI Governance | CoreIdentity",
+    "description": "Keep financial workflows within approved authority. See how a scoped, governed AI workflow could work for Banking & Financial Services."
   },
   "/governance/sovereign": {
     "title": "Sovereign & Government AI Governance | CoreIdentity",
-    "description": "Explore sovereign and government AI governance requirements for institutional authority, controlled execution, oversight, and evidence."
+    "description": "Keep public authority with the institution. See how a scoped, governed AI workflow could work for Sovereign & Government."
   },
   "/governance/legal": {
     "title": "Legal & Professional Services AI Governance | CoreIdentity",
-    "description": "Explore AI governance for legal and professional services, including confidentiality, delegated authority, oversight, and accountability."
+    "description": "Keep attorneys and matter owners in charge. See how a scoped, governed AI workflow could work for Legal & Professional Services."
   },
   "/governance/education": {
     "title": "Education AI Governance | CoreIdentity",
-    "description": "Explore AI governance for education, including institutional authority, student information, oversight, and accountable autonomous execution."
+    "description": "Keep institutional authority over student records. See how a scoped, governed AI workflow could work for Education."
   },
   "/governance/finance": {
     "title": "Corporate Finance AI Governance | CoreIdentity",
-    "description": "Explore AI governance for financial operations, including authorization, segregation of duties, oversight, and audit evidence."
+    "description": "Delegate close preparation, not financial approval. See how a scoped, governed AI workflow could work for Corporate Finance."
   },
   "/governance/hospitality": {
     "title": "Hospitality AI Governance | CoreIdentity",
-    "description": "CoreIdentity governs guest payment and personal data across brands and borders — enforcing PCI-DSS, GDPR, and data-sovereignty requirements on every autonomous agent."
+    "description": "Give property teams help without giving away approval. See how a scoped, governed AI workflow could work for Hospitality."
   },
   "/governance/logistics": {
     "title": "Logistics & Supply Chain AI Governance | CoreIdentity",
-    "description": "CoreIdentity governs routing, customs clearance, and party screening across the supply chain — enforcing CISA, DHS, and export-control obligations on every autonomous action."
+    "description": "Delegate exception tracking, not shipment release. See how a scoped, governed AI workflow could work for Logistics & Supply Chain."
   },
   "/governance/manufacturing": {
     "title": "Manufacturing AI Governance | CoreIdentity",
-    "description": "CoreIdentity protects CUI and controlled technical data across design and production — enforcing CMMC, ITAR, and EAR requirements on every autonomous agent."
+    "description": "Keep operations and production approvals separate. See how a scoped, governed AI workflow could work for Manufacturing."
   },
   "/governance/private-capital": {
     "title": "Private Capital AI Governance | CoreIdentity",
-    "description": "CoreIdentity governs diligence, valuation, and LP-reporting agents — enforcing SEC private-fund rules, FINRA information barriers, and fiduciary duty with cryptographic evidence."
+    "description": "Speed up portfolio work without delegating investment decisions. See how a scoped, governed AI workflow could work for Private Capital."
   },
   "/governance/real-estate": {
     "title": "Real Estate AI Governance | CoreIdentity",
-    "description": "CoreIdentity governs origination, title, and closing agents against money-laundering and consumer-protection risk — enforcing FinCEN, the Bank Secrecy Act, and CFPB rules."
+    "description": "Delegate follow-up, not closing or payment authority. See how a scoped, governed AI workflow could work for Real Estate."
   },
   "/governance/retail": {
     "title": "Retail AI Governance | CoreIdentity",
-    "description": "CoreIdentity governs pricing, payments, and personalization agents across millions of consumers — enforcing PCI-DSS, CCPA/CPRA, and consumer-protection law."
+    "description": "Improve operational follow-through without losing pricing or refund control. See how a scoped, governed AI workflow could work for Retail."
   },
   "/governance-console": {
     "title": "Governance Console | CoreIdentity",
-    "description": "An interactive representative view of CoreIdentity Trust Infrastructure governing autonomous execution across the agent lifecycle."
+    "description": "An interactive simulation of Trust Infrastructure for Autonomous Execution, using fictional agents and example records."
   },
   "/markets-we-serve": {
-    "title": "Markets We Serve | CoreIdentity Development Group",
-    "description": "One Governance Ecosystem across institutional environments where autonomous execution carries material consequence."
+    "title": "Markets We Serve | CoreIdentity",
+    "description": "Explore where CoreIdentity applies Governed AI Operations in regulated and mission-critical environments."
   },
   "/blog/deployed-at-scale-ungoverned-by-design": {
     "title": "Deployed at Scale, Ungoverned by Design | CoreIdentity",

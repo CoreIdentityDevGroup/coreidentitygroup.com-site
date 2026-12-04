@@ -4,9 +4,8 @@ import { Helmet } from "react-helmet-async";
 
 /**
  * GovernanceConsolePage
- * A live view of the working CoreIdentity Governance Infrastructure.
- * Renders the full agent lifecycle — deploy, govern, retire — with every
- * governance layer doing its job. PCM tenant patterns; client identity masked.
+ * Browser-only demonstration of the agent lifecycle with scripted synthetic examples.
+ * Does not connect to a tenant, deploy an agent, or produce signed evidence.
  *
  * Self-contained styling (gic- prefix) — no external CSS/Tailwind dependency.
  */
@@ -39,33 +38,33 @@ const AGENTS: AgentDef[] = [
 type ModeKey = "deploy" | "govern" | "retire";
 
 const MODE_META: Record<ModeKey, { num: string; label: string; runLabel: string; desc: string }> = {
-  deploy: { num: "A", label: "Deploy Governed Agent", runLabel: "Deploy Agent", desc: "Provision a governed capability under defined institutional authority." },
-  govern: { num: "B", label: "Govern an Action", runLabel: "Govern Action", desc: "A live agent attempts an action. Watch every layer evaluate it." },
-  retire: { num: "C", label: "Retire an Agent", runLabel: "Retire Agent", desc: "Decommission an agent and seal its complete audit trail." },
+  deploy: { num: "A", label: "Deploy Governed Agent", runLabel: "Simulate Deployment", desc: "Provision a governed capability under defined institutional authority." },
+  govern: { num: "B", label: "Govern an Action", runLabel: "Simulate Authorization", desc: "See how an example request is evaluated against an example grant." },
+  retire: { num: "C", label: "Retire an Agent", runLabel: "Simulate Retirement", desc: "Walk through an example of revoking authority and retaining records." },
 };
 
 const FLOWS: Record<ModeKey, FlowStep[]> = {
   deploy: [
     { layer: "smartnation", state: "PROVISIONED", status: (a) => `Provisioning <span class="gic-hl">${a.label}</span> under delegated institutional authority. Governance profile attached.` },
-    { layer: "fgv", state: "VERIFIED", status: () => `Verifying the governing policy set before activation. Checking for contradictions and invalid states... <span class="gic-ok">Policy assurance complete.</span> Signed evidence preserved.` },
+    { layer: "fgv", state: "VERIFIED", status: () => `Verifying the governing policy set before activation. Checking for contradictions and invalid states... <span class="gic-ok">Policy assurance complete.</span> Example assurance record retained.` },
     { layer: "ais", state: "ISSUED", status: (a) => `Establishing a verifiable execution identity for <span class="gic-hl">${a.id}</span>. Authority binding completed. <span class="gic-ok">Identity valid.</span>` },
     { layer: "sentinel", state: "BOUND", status: () => `Binding policy boundaries to the agent. Authorization scope set. Approval gates configured. <span class="gic-ok">Fail-closed enforcement active.</span>` },
     { layer: "nexus", state: "REGISTERED", status: () => `Registering the governed capability for coordinated execution. Policy propagation complete. <span class="gic-ok">Execution remains governed.</span>` },
-    { layer: "ago", state: "MONITORING", status: () => `Activating continuous governance assurance. Operational baseline established. <span class="gic-ok">Continuous oversight live.</span>` },
+    { layer: "ago", state: "MONITORING", status: () => `Activating continuous governance assurance. Operational baseline established. <span class="gic-ok">Example oversight step shown.</span>` },
   ],
   govern: [
     { layer: "ais", state: "VALIDATED", status: (a) => `Validating the execution identity <span class="gic-hl">${a.id}</span> against active authority and credential state... <span class="gic-ok">Valid, non-revoked.</span>` },
     { layer: "sal", state: "EVALUATING", iiaac: true, status: () => `Evaluating the action across the required authorization dimensions. Every control must pass before execution.` },
     { layer: "mcp", state: "GOVERNED", status: () => `Governing external system access. Authorized scope checked; default-deny enforced; evidence capture active.` },
-    { layer: "sentinel", state: "ENFORCED", status: () => `Runtime policy enforcement complete. Evidence captured. Signed proof artifact generated.` },
+    { layer: "sentinel", state: "ENFORCED", status: () => `Runtime policy enforcement complete. Evidence captured. Example authorization record prepared.` },
   ],
   retire: [
     { layer: "ago", state: "INITIATED", status: () => `Decommission sequence initiated. Capturing final governance state. Approval recorded.` },
     { layer: "nexus", state: "REMOVED", status: () => `Removing the capability from coordinated execution. In-flight actions completed within authorized scope, then halted. <span class="gic-ok">No orphaned tasks.</span>` },
     { layer: "ais", state: "REVOKED", status: (a) => `Revoking execution authority for <span class="gic-hl">${a.id}</span>. Revocation propagated across the governance infrastructure. <span class="gic-ok">Access invalidated.</span>` },
-    { layer: "sentinel", state: "SEALED", status: () => `Sealing the final evidence record. Complete decision history retained and signed. <span class="gic-ok">Immutable trail preserved.</span>` },
+    { layer: "sentinel", state: "SEALED", status: () => `Sealing the final evidence record. Example decision record retained. <span class="gic-ok">Example trail retained.</span>` },
     { layer: "smartnation", state: "RELEASED", status: () => `Delegated capability released. Governance profile archived.` },
-    { layer: "fgv", state: "ATTESTED", status: () => `Generating the decommission attestation. <span class="gic-ok">Final evidence package signed and preserved.</span>` },
+    { layer: "fgv", state: "ATTESTED", status: () => `Generating the decommission attestation. <span class="gic-ok">Example evidence package shown.</span>` },
   ],
 };
 
@@ -84,7 +83,7 @@ const IIAAC = [
 interface StepVisual { state: StepState; stateLabel: string; statusHtml: string; verdict: "" | "ok" | "deny"; }
 interface ResultData { good: boolean; headline: string; sub: string; }
 interface ArtifactRow { k: string; v: string; cls: string; }
-interface ArtifactData { title: string; badge: string; rows: ArtifactRow[]; sigAlg: string; }
+interface ArtifactData { title: string; badge: string; rows: ArtifactRow[]; }
 interface LedgerEntry { tagClass: string; tagLabel: string; id: string; desc: string; time?: string; }
 
 function hex(n: number): string { let s = ""; for (let i = 0; i < n; i++) s += "0123456789abcdef"[Math.floor(Math.random() * 16)]; return s; }
@@ -139,7 +138,7 @@ export function GovernanceConsolePage() {
     const myRun = ++runIdRef.current;
     setRunning(true);
     reset(mode);
-    setHint("Processing through the Governance Infrastructure...");
+    setHint("Simulating the governance workflow...");
     await sleep(80);
 
     const flow = FLOWS[mode];
@@ -174,7 +173,7 @@ export function GovernanceConsolePage() {
           patchStep(i, { state: "done", stateLabel: "DENY", verdict: "deny", statusHtml: `<span class="gic-deny">Authorization control failed. ${scn.reason} Execution halted.</span>` });
           break;
         } else {
-          patchStep(i, { state: "done", stateLabel: "5/5 PASS", verdict: "ok", statusHtml: `<span class="gic-ok">All required authorization dimensions passed.</span> Action authorized to proceed.` });
+          patchStep(i, { state: "done", stateLabel: "5/5 PASS", verdict: "ok", statusHtml: `<span class="gic-ok">All required authorization dimensions passed.</span> Example authorization allowed.` });
         }
       } else {
         await sleep(600);
@@ -190,24 +189,24 @@ export function GovernanceConsolePage() {
       const good = !denied;
       setResult({
         good,
-        headline: good ? "ACTION AUTHORIZED" : "ACTION DENIED",
+        headline: good ? "SIMULATED AUTHORIZATION: ALLOW" : "SIMULATED AUTHORIZATION: DENY",
         sub: good
-          ? "All governance layers cleared the action. It proceeds with a signed authorization artifact and a full audit trail."
-          : "The Governance Infrastructure halted the action deterministically. A signed rejection artifact was generated and the request escalated to a human operator.",
+          ? "The example request passes the modeled authorization checks. No external action was taken, and no destination outcome was verified."
+          : "The example request fails a modeled authorization check. The example record shows the denial; no notification was sent.",
       });
       setArtifact(buildGovernArtifact(good, scn, agent));
       pushLedger({ tagClass: good ? "gic-tag-ok" : "gic-tag-deny", tagLabel: good ? "ALLOW" : "DENY", id: scn.code + "-" + hex(6), desc: scn.action });
     } else if (mode === "deploy") {
-      setResult({ good: true, headline: "AGENT DEPLOYED \u2014 FULLY GOVERNED", sub: "The agent is live and operates under the complete Governance Infrastructure from its first action. Every future action will be identity-bound, IIAAC-evaluated, and audit-logged." });
+      setResult({ good: true, headline: "SIMULATED DEPLOYMENT COMPLETE", sub: "The example shows identity and authority being assigned to an agent. No agent was deployed." });
       setArtifact(buildLifecycleArtifact("deploy", agent));
       pushLedger({ tagClass: "gic-tag-deploy", tagLabel: "DEPLOY", id: "GOV-DEPLOY-" + hex(6), desc: agent.label });
     } else {
-      setResult({ good: true, headline: "AGENT RETIRED \u2014 AUDIT TRAIL SEALED", sub: "The agent is fully decommissioned. Its credential is revoked, its complete decision history is sealed and signed, and a decommission attestation is available for regulatory export." });
+      setResult({ good: true, headline: "SIMULATED RETIREMENT COMPLETE", sub: "The example shows how authority could be withdrawn and lifecycle records retained. No credentials were changed and no attestation was issued." });
       setArtifact(buildLifecycleArtifact("retire", agent));
       pushLedger({ tagClass: "gic-tag-retire", tagLabel: "RETIRE", id: "GOV-RETIRE-" + hex(6), desc: agent.label });
     }
 
-    setHint("Complete \u2014 see signed artifact below");
+    setHint("Simulation complete. See the example record below.");
     setRunning(false);
   };
 
@@ -220,15 +219,15 @@ export function GovernanceConsolePage() {
     <div className="gic-root">
       <Helmet>
         <title>Governance Console | CoreIdentity</title>
-        <meta name="description" content="An interactive representative view of CoreIdentity Trust Infrastructure governing autonomous execution across the agent lifecycle." />
+        <meta name="description" content="An interactive simulation of Trust Infrastructure for Autonomous Execution, using fictional agents and example records." />
       </Helmet>
 
       <style>{CSS}</style>
 
-      <div className="gic-eyebrow"><span className="gic-dot" />Interactive View \u00b7 Trust Infrastructure</div>
+      <div className="gic-eyebrow"><span className="gic-dot" />Interactive Simulation \u00b7 CoreIdentity</div>
       <h1 className="gic-h1">Governed Autonomous Execution</h1>
       <p className="gic-subtitle">
-        An interactive representative view of Trust Infrastructure governing autonomous execution across its lifecycle. The console presents institutional governance capabilities rather than proprietary implementation components. Select a lifecycle event to observe how authority, policy, identity, execution boundaries, coordination, external access, evidence, and assurance operate together under Autonomous Execution Governance.
+        Explore how Trust Infrastructure for Autonomous Execution is designed to handle deployment, authorization, and retirement. This browser-only simulation uses fictional agents and example records. It does not access customer systems, deploy agents, or generate signed evidence.
       </p>
 
       <div className="gic-label">01 &mdash; Select a Lifecycle Event</div>
@@ -325,8 +324,8 @@ export function GovernanceConsolePage() {
               </div>
             ))}
             <div className="gic-art-sig">
-              <div className="gic-art-line"><span className="gic-art-key">proof_signature</span></div>
-              <div className="gic-art-val">{artifact.sigAlg}:{hex(64)}{hex(64)}</div>
+              <div className="gic-art-line"><span className="gic-art-key">signature_status</span></div>
+              <div className="gic-art-val">Not generated in this simulation</div>
             </div>
           </div>
         </div>
@@ -334,7 +333,7 @@ export function GovernanceConsolePage() {
 
       {ledger.length > 0 ? (
         <div className="gic-ledger">
-          <div className="gic-label">Governance Event Ledger &mdash; This Session</div>
+          <div className="gic-label">Simulated Governance Events &mdash; This Session</div>
           {ledger.map((it, idx) => (
             <div key={idx} className="gic-ledger-item">
               <span className={"gic-ledger-tag " + it.tagClass}>{it.tagLabel}</span>
@@ -347,7 +346,7 @@ export function GovernanceConsolePage() {
       ) : null}
 
       <div className="gic-disclaimer">
-        An interactive representative view of CoreIdentity Trust Infrastructure using governance scenarios. It illustrates how institutional governance capabilities operate together across the agent lifecycle &mdash; provisioning, runtime governance, and decommission &mdash; without exposing proprietary implementation architecture. Tenant identity is masked; technical identifiers and proof representations shown are illustrative.
+        The controls, outcomes, identifiers, timings, and signature values shown here are illustrative. They are not production telemetry, measured performance, cryptographic evidence, or an attestation.
       </div>
     </div>
   );
@@ -366,10 +365,10 @@ function buildGovernArtifact(good: boolean, scn: GovernScenario, agent: AgentDef
   if (!good) rows.push({ k: "rejection_reason", v: '"' + scn.reason + '"', cls: "red" });
   rows.push({ k: "external_access_control", v: scn.external ? "engaged \u00b7 audit-logged" : "not engaged", cls: "" });
   rows.push({ k: "policy_version", v: "pol_v2.4.1", cls: "" });
-  rows.push({ k: "arbitration_latency_ms", v: (1.2 + Math.random() * 1.6).toFixed(1), cls: "blue" });
+  rows.push({ k: "example_latency_ms", v: (1.2 + Math.random() * 1.6).toFixed(1), cls: "blue" });
   rows.push({ k: "proof_pack_id", v: ppid, cls: "" });
   rows.push({ k: "escalation_routed", v: good ? "n/a" : "true \u00b7 operator notified", cls: good ? "" : "green" });
-  return { title: "Signed Proof Artifact", badge: "ML-DSA-65 \u00b7 FIPS 204", rows, sigAlg: "ml-dsa-65" };
+  return { title: "Example Authorization Record", badge: "Illustrative", rows };
 }
 
 function buildLifecycleArtifact(kind: "deploy" | "retire", agent: AgentDef): ArtifactData {
@@ -395,11 +394,11 @@ function buildLifecycleArtifact(kind: "deploy" | "retire", agent: AgentDef): Art
       { k: "execution_status", v: "REMOVED", cls: "green" },
       { k: "audit_record", v: "SEALED \u00b7 signed", cls: "green" },
       { k: "labor_position", v: "RELEASED", cls: "" },
-      { k: "decommission_attestation", v: "FIPS 205 signed", cls: "green" },
+      { k: "decommission_attestation", v: "Not issued", cls: "green" },
     ]);
   }
   rows.push({ k: "proof_pack_id", v: ppid, cls: "" });
-  return { title: "Signed Governance Artifact", badge: "SLH-DSA-128s \u00b7 FIPS 205", rows, sigAlg: "slh-dsa-128s" };
+  return { title: "Example Lifecycle Record", badge: "Illustrative", rows };
 }
 
 function initSteps(m: ModeKey): StepVisual[] {

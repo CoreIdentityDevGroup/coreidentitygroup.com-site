@@ -33,22 +33,21 @@ export default function BlogIndexPage() {
   return (
     <div className="cidg-insights-index">
       <Helmet>
-        <title>Blog — CoreIdentity Development Group</title>
+        <title>Insights | CoreIdentity</title>
         <meta
           name="description"
-          content="Insights on provable AI decision governance, post-quantum cryptography, and enterprise AI operations from CoreIdentity Development Group."
+          content="CoreIdentity perspectives on governed AI operations, execution evidence, and post-quantum security."
         />
       </Helmet>
 
       <div className="text-xs font-medium tracking-[0.22em] text-white/40 mb-6">
-        COREIDENTITY BLOG
+        COREIDENTITY INSIGHTS
       </div>
       <h1 className="text-4xl font-semibold tracking-tight mb-4">
         Insights on Governed AI
       </h1>
       <p className="text-white/60 text-lg leading-relaxed mb-16 max-w-2xl">
-        Technical perspective and operational experience from the team building
-        institutional trust infrastructure for autonomous systems.
+        Research and practical lessons on how institutions authorize agents, oversee their work, and establish evidence of the outcome.
       </p>
 
       {loading ? (

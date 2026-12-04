@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { SectionHead, InfoCard, ProofStat, InstitutionalCTA, PlatinumProof } from "../components/institutional";
+import { SectionHead, InfoCard, InstitutionalCTA, PlatinumProof } from "../components/institutional";
 
 // Platform Architecture — the technical overview for CTOs and security
 // evaluators. Describes the three institutional architecture layers at a
@@ -7,17 +7,17 @@ import { SectionHead, InfoCard, ProofStat, InstitutionalCTA, PlatinumProof } fro
 // with the rest of the site.
 
 const ARCHITECTURE_SUMMARY = [
-  { name: "Execution Integrity", to: "/execution-integrity", desc: "Every consequential action is provably attributable to a verified identity, at the moment it happens." },
-  { name: "Verification at Scale", to: "/verification-at-scale", desc: "Policy is proven correct before it activates, and enforced identically across every agent, every time." },
-  { name: "Sovereign Assurance", to: "/sovereign-assurance", desc: "Authority stays accountable as it is delegated across a fleet — traceable, and contained if it drifts." },
+  { name: "Execution Integrity", to: "/execution-integrity", desc: "Connect requests on governed paths to the agent and the authority it relied on." },
+  { name: "Verification at Scale", to: "/verification-at-scale", desc: "Test specified policy cases before activation and record runtime authorization decisions." },
+  { name: "Sovereign Assurance", to: "/sovereign-assurance", desc: "Trace scoped delegations and define how supported paths deny or escalate when authority changes." },
 ];
 
 const TIMELINE: { phase: string; title: string; detail: string }[] = [
   { phase: "Foundation", title: "Identity & authorization", detail: "A verifiable identity and a deterministic, fail-closed authorization boundary were established first — nothing else in the architecture is meaningful without this." },
-  { phase: "Enforcement", title: "Policy, orchestration & evidence", detail: "Policy enforcement, governed multi-agent orchestration, and autonomous supervision came online together, each writing to an immutable audit trail from day one." },
-  { phase: "Verification", title: "Formal proof at scale", detail: "Formal verification was added so policy correctness is proven before activation, not discovered in production — validated under continuous adversarial testing, every invariant held, no exceptions." },
-  { phase: "Hardening", title: "Post-quantum across every surface", detail: "The full enforcement chain migrated to NIST-finalized post-quantum standards (FIPS 203/204/205) — the first commercial platform in production with all three." },
-  { phase: "Scale", title: "Governed connectivity & consensus", detail: "External AI clients can now connect under the same enforcement every internal agent inherits, and consequential decisions require independent multi-provider agreement before executing." },
+  { phase: "Enforcement", title: "Policy, orchestration & evidence", detail: "Policy enforcement and governed coordination are designed to record the authorization decision and the evidence available for the action." },
+  { phase: "Verification", title: "Policy verification", detail: "Verify selected policy properties and test in-scope, out-of-scope, and revoked requests before relying on a governed workflow." },
+  { phase: "Hardening", title: "Post-quantum design", detail: "The architecture considers post-quantum approaches for identity, evidence, and transport. Algorithm selection is not evidence of implementation on a specific path or of module validation." },
+  { phase: "Scale", title: "Governed connectivity & consensus", detail: "Confirm approved connection points and supported tools. If an action cannot be mediated, disclose the visibility gap rather than representing it as controlled." },
 ];
 
 export function PlatformPage() {
@@ -37,22 +37,18 @@ export function PlatformPage() {
           Platform Architecture
         </div>
         <h1 className="mt-4 font-serif text-display-xl tracking-tight text-[#151d2a] md:text-display-2xl">
-          The full governance substrate, end to end
+          How authority becomes an execution control
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[#465365] md:text-xl">
-          This is the page for institutional evaluators who want depth before they sign. CoreIdentity
-          is not an application layered over autonomous AI — it is the architectural substrate that
-          makes every decision provable: authorized before execution, attributed to a verified
-          identity, bounded by codified policy, and recorded in a tamper-evident trail hardened
-          against current and future threats.
+          Trust Infrastructure for Autonomous Execution carries the authority an institution grants into the workflow. For supported actions routed through its controls, it checks the agent, the requested action and the current grant before execution. The authorization decision and the outcome are separate records.
         </p>
       </section>
 
       <section>
         <SectionHead
           eyebrow="The architecture"
-          title="Three layers, one substrate"
-          intro="Every agent action passes through a governed chain before execution is permitted. Each layer has a distinct job and a clear boundary."
+          title="Three views of execution assurance"
+          intro="These views describe how identity, policy verification, and delegated authority support actions routed through the governed path."
         />
         <div className="grid gap-4 md:grid-cols-2">
           {ARCHITECTURE_SUMMARY.map((l) => (
@@ -76,31 +72,29 @@ export function PlatformPage() {
         />
         <div className="grid items-stretch gap-4 md:grid-cols-3">
           <InfoCard title="Reasoning">
-            Any model, agent, or orchestration framework generating an intended action. Nothing it
-            proposes reaches production systems unchecked.
+            A model or agent proposes an action. CoreIdentity evaluates supported requests routed through the authorization boundary. It does not enforce actions that bypass that boundary.
           </InfoCard>
           <div className="flex flex-col items-center justify-center rounded-2xl border border-accent/30 bg-accent/5 p-6 text-center">
             <div className="font-serif text-lg text-accent">Authorization</div>
-            <div className="mt-1 text-xs text-[#465365]">Evaluated in milliseconds, every time</div>
+            <div className="mt-1 text-xs text-[#465365]">Current authority checked before execution</div>
             <div className="mt-3 rounded-full border border-accent/30 px-3 py-1 text-xs text-accent">deterministic · fail-closed</div>
           </div>
           <InfoCard title="Execution">
-            Only actions that clear authorization reach real infrastructure — databases, payment
-            rails, external systems. Anything uncertified is default-deny.
+            A supported integration executes a request only after the required authorization checks pass. Where the destination supplies corroborating evidence, verification checks the result there. A tool reporting success does not establish that the work happened.
           </InfoCard>
         </div>
       </section>
 
       <section>
-        <SectionHead title="Production posture" intro="Operating infrastructure, sourced from verified live deployments — not a roadmap." />
+        <SectionHead title="What a pilot can establish" intro="Evaluate a specific workflow and its operating evidence before broadening scope." />
         <PlatinumProof />
       </section>
 
       <section>
         <SectionHead
-          eyebrow="Build timeline"
-          title="How the substrate was built"
-          intro="The architecture matured in deliberate phases — each adding a layer of assurance on the one beneath it, rather than bolting controls on after deployment."
+          eyebrow="Architecture design"
+          title="How the controls fit together"
+          intro="Each part has a separate job. Which controls can be relied on depends on the chosen workflow, connected systems, and evidence available in that environment."
         />
         <ol className="space-y-4">
           {TIMELINE.map((t, i) => (

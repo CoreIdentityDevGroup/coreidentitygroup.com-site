@@ -112,7 +112,7 @@ export function ProofStat({
 }
 
 export const PLATINUM_STATEMENT =
-  "Our infrastructure is under continuous adversarial validation through the execution of a Platinum Test Suite against the Computational Trust Fabric's institutional assurance domains — sustained adversarial pressure, simulated breach, load collapse, cryptographic attack, regulatory edge case, and coordinated multi-vector failure — all against live production infrastructure. Every governance invariant held. Every boundary enforced. No exceptions.";
+  "A scoped pilot can establish whether an authorized request proceeds, a request outside the grant is denied, and a withdrawn grant stops the next governed action. Verification checks the destination where reliable evidence is available. When the outcome cannot be independently confirmed, it remains unverified.";
 
 export function PlatinumProof() {
   return (
@@ -156,13 +156,11 @@ export function InstitutionalCTA() {
     <section className="rounded-3xl border border-accent/20 bg-accent/5 p-8 text-center md:p-10">
       <h2 className="font-serif text-display-md text-slate-950">Bring this in front of your evaluators</h2>
       <p className="mx-auto mt-3 max-w-2xl leading-relaxed text-slate-950-secondary">
-        CoreIdentity is institutional infrastructure for autonomous systems — a governance
-        substrate, not an application bolted on after the fact. Bring your security, legal,
-        and compliance reviewers; we will walk the full enforcement architecture.
+        Bring your security, legal, and compliance reviewers to discuss one workflow, the authority you want to delegate, the connections we can govern, and the evidence you would need before expanding.
       </p>
       <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
         <a
-          href="/ciag"
+          href="/advisory/engage"
           className="inline-flex items-center justify-center rounded-xl bg-accent px-6 py-3 text-sm font-semibold text-carbon transition hover:bg-accent-strong"
         >
           Request Governance Architecture Review

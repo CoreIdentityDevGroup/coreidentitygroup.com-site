@@ -38,8 +38,8 @@ const FALLBACK_MEMBERS: SanityTeamMember[] = [
 
 // Hardcoded bio paragraphs shown for the fallback member
 const TODD_CANONICAL_BIO = [
-  `Todd Morgan is the Founder and Chief Executive Officer of CoreIdentity Development Group and the architect of the CoreIdentity Governance Ecosystem for the Autonomous Era.`,
-  `His current work is focused on establishing Trust Infrastructure as a foundational institutional discipline for organizations adopting increasingly autonomous systems. He originated Autonomous Execution Governance as the operating doctrine for governing delegated machine authority and developed the Institutional Chain of Legitimacy to connect every autonomous action to a valid source of institutional authority.`,
+  `Todd Morgan is the Founder and Chief Executive Officer of CoreIdentity and the architect of the CoreIdentity Governance Ecosystem for the Autonomous Era.`,
+  `His current work is focused on developing Trust Infrastructure for Autonomous Execution as a foundational institutional discipline for organizations adopting increasingly autonomous systems. He originated Autonomous Execution Governance as the operating doctrine for governing delegated machine authority and developed the Institutional Chain of Legitimacy to connect every autonomous action to a valid source of institutional authority.`,
   `Together, these concepts form the CoreIdentity Governance Ecosystem—an integrated architecture spanning executive governance, operational controls, verifiable identity, policy-bound execution, continuous assurance, and institutional accountability. Through CoreIdentity, Todd is leading the development of the infrastructure and governance capabilities institutions will require to safely expand autonomous execution without surrendering control.`,
   `Todd also leads CoreIdentity’s executive AI governance practice. In that role, he works with institutional leaders to establish the decision rights, operating models, controls, assurance, and accountability required to govern AI today while preparing for increasingly autonomous execution.`,
   `Todd serves on the Global Advisory Board of the International Artificial Intelligence Committee (STANAIC™) as Senior Advisor and Lead Technical Expert for Executive AI Governance. He contributes to a research team developing a reference architecture for agentic AI governance, with a focus on how institutions delegate authority, intervene when conditions change, and verify what actually happened after an AI system acts. At CoreIdentity, Todd uses this research to challenge the Governance Ecosystem’s assumptions and define what its controls must prove before institutions can rely on them.`,
@@ -63,7 +63,7 @@ function MemberCard({ member }: { member: SanityTeamMember }) {
           <div>
             {member._id === "todd-morgan" ? (
               <div className="cidg-leadership-profile-photo-wrap">
-                <img src={ToddMorganLeadershipProfile} width="640" height="896" alt="Todd Morgan, Founder and Chief Executive Officer of CoreIdentity Development Group" className="cidg-leadership-profile-photo" loading="eager" decoding="async" />
+                <img src={ToddMorganLeadershipProfile} width="640" height="896" alt="Todd Morgan, Founder and Chief Executive Officer of CoreIdentity" className="cidg-leadership-profile-photo" loading="eager" decoding="async" />
               </div>
             ) : null}
             <div className="text-2xl font-semibold text-white">{member.name}</div>
@@ -127,10 +127,10 @@ export function LeadershipPage() {
     <div className="space-y-12 cidg-leadership-page">
       <Helmet>
         <title>Leadership | CoreIdentity</title>
-        <meta name="description" content="Todd Morgan leads CoreIdentity as Founder and CEO, establishing Trust Infrastructure and the Governance Ecosystem for the Autonomous Era." />
+        <meta name="description" content="Todd Morgan leads CoreIdentity as Founder and CEO, developing Governed AI Operations and Trust Infrastructure for Autonomous Execution." />
       </Helmet>
       <div className="space-y-4">
-        <Eyebrow>COREIDENTITY DEVELOPMENT GROUP</Eyebrow>
+        <Eyebrow>COREIDENTITY</Eyebrow>
         <PageTitle>Leadership</PageTitle>
         <p className="text-white/70 max-w-3xl leading-relaxed">CoreIdentity is led by founder and Chief Executive Officer Todd Morgan, who is establishing the institutional architecture required for organizations to govern autonomous execution while preserving human authority, accountability, and control.</p>
       </div>

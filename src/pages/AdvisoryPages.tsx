@@ -31,7 +31,7 @@ function AdvisoryShell({ children }: { children: ReactNode }) {
   }, [pathname]);
 
   return <div className="advisory-site">
-    <div className="advisory-lockup"><Link to="/advisory"><strong>COREIDENTITY</strong><span>ADVISORY GROUP</span></Link></div>
+    <div className="advisory-lockup"><Link to="/advisory"><strong>COREIDENTITY</strong><span>ADVISORY</span></Link></div>
     <nav ref={advisoryNavRef} className="advisory-nav" aria-label="Advisory navigation">
       {advisoryNav.map(([to, label]) => <Link key={to} ref={pathname === to ? activeLinkRef : undefined} to={to} className={pathname === to ? "is-active" : ""}>{label}</Link>)}
     </nav>
@@ -58,7 +58,7 @@ function Closing({ title = "Establish the governance required for what comes nex
 export function AdvisoryHomePage() {
   return <AdvisoryShell><Meta title="AI Governance Advisory" description="CoreIdentity helps institutions establish the governance required to adopt, scale, and govern AI from assisted decisions through autonomous execution." /><Hero eyebrow="Advisory" title="Executive AI Governance" lead="From AI adoption to autonomous execution, we help institutions establish the governance required to remain in control." />
     {/* GOVERNED_TRANSFORMATION_RELEASE_20260909 */}
-    <Section eyebrow="Governed Autonomous Transformation" title="Turn workforce opportunities into accountable transformation.">
+    <Section eyebrow="Governed AI Operations" title="Turn workforce opportunities into accountable transformation.">
       <p>CoreIdentity connects executive advisory with workforce design, governed implementation, and ongoing assurance. We help institutions evaluate workflow opportunities, build a business case, compose the workforce with SmartNation AI, establish accountable authority, and compare expected value with recorded outcomes.</p>
       <Cards items={[
         {title:"Assess the opportunity",text:"Document the workflow, evidence, cost baseline, readiness, and assumptions. Distinguish client savings from delivery and ongoing governance costs."},
@@ -66,7 +66,7 @@ export function AdvisoryHomePage() {
         {title:"Establish authority",text:"Record accountable ownership, scope, boundaries, policy approval, and expiry. Preserve an audit history of decisions and rejected actions."},
         {title:"Coordinate and improve",text:"Coordinate implementation with accountable stakeholders. Review deployment evidence and operating observations to compare outcomes with the original business case."},
       ]} />
-      <p>Assess → Identify → Design → Deploy → Govern → Optimize. Each engagement connects institutional priorities with workforce capabilities, the required operating integrations, and governance controls. Financial projections remain estimates until supported by measured results.</p>
+      <p>A first engagement can focus on one workflow. We document the current process, the actions a person must still approve, the systems and permissions in scope, and the evidence we need to see before recommending a pilot or rollout.</p>
       <div className="advisory-inline-links"><Link to="/smartnation-ai">Explore workforce intelligence →</Link><Link to="/advisory/engage">Discuss a transformation opportunity →</Link></div>
     </Section>
     <Section eyebrow="The Governance Imperative" title="AI capability is advancing faster than institutional governance."><p>AI can influence decisions, interact with institutional systems, process sensitive information, initiate workflows, and increasingly execute actions on behalf of organizations. Yet responsibility remains with the institution.</p><p>Effective AI governance makes authority, accountability, requirements, controls, monitoring, and assurance operational.</p></Section>

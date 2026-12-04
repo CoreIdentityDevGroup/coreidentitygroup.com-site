@@ -8,7 +8,7 @@ export function SovereignAssurancePage() {
         <title>Sovereign Assurance | CoreIdentity</title>
         <meta
           name="description"
-          content="Sovereign Assurance keeps authority accountable as it is delegated across a fleet of autonomous agents — tracing lineage and containing compromise before it spreads."
+          content="Sovereign Assurance describes how authority and accountability are traced across governed multi-agent workflows."
         />
       </Helmet>
 
@@ -20,7 +20,7 @@ export function SovereignAssurancePage() {
             In a fleet, authority passes from agent to agent, and trust can silently compound down
             the chain. One compromised link can propagate elevated permissions across a workflow
             no person ever inspected.{" "}
-            <span className="text-ink">Sovereign Assurance keeps that boundary intact, no matter how deep the chain runs.</span>
+            <span className="text-ink">Sovereign Assurance defines how to trace and constrain delegations across the connected workflow.</span>
           </>
         }
       />
@@ -35,26 +35,23 @@ export function SovereignAssurancePage() {
         />
         <div className="grid gap-4 md:grid-cols-3">
           <InfoCard title="Traceable lineage">
-            Every identity carries a record of who created it, who delegated to it, and how its
-            behavior has evolved since. Authority earned at issuance is not authority held forever.
+            Track who granted authority, the scope and expiry of each delegation, and the evidence required for review. Authority at issuance is not authority held forever.
           </InfoCard>
           <InfoCard title="Continuous supervision">
-            The fleet is watched for drift and policy violation in real time, with every
-            intervention recorded permanently — not reconstructed after the fact.
+            Use the monitoring signals available for the supported workflow to review deviations and decide how to escalate. Monitoring does not imply the ability to block an action.
           </InfoCard>
           <InfoCard title="Contained, not guessed">
-            When a delegation link breaks or behavior drifts outside its bounds, the chain stops
-            rather than propagating authority it can no longer account for.
+            On supported enforcement paths, a missing or invalid grant stops the governed request from proceeding. Specify how connected systems handle revocation and in-flight work.
           </InfoCard>
         </div>
       </section>
 
       <section>
-        <SectionHead title="Operating today" intro="Delegation is governed and accountable across the live fleet." />
+        <SectionHead title="What to validate" intro="Test authority, oversight, and containment in the specific deployment." />
         <div className="grid gap-4 sm:grid-cols-3">
-          <ProofStat value="Live" label="Delegation lineage" detail="Traced across the fleet, not reconstructed after an incident" />
-          <ProofStat value="Continuous" label="Standing review" detail="Authority is reweighted as behavior changes" />
-          <ProofStat value="Fail-closed" label="Containment" detail="A broken or drifting link stops the chain" />
+          <ProofStat value="Lineage" label="Who granted authority?" detail="Verify the trace from institution to each scoped delegation" />
+          <ProofStat value="Review" label="How do boundaries change?" detail="Define monitoring coverage and reapproval triggers" />
+          <ProofStat value="Containment" label="What happens when authority ends?" detail="Test that revocation stops the next action on the governed path" />
         </div>
       </section>
 

@@ -19,47 +19,42 @@ export function FAQPage() {
         <title>Frequently Asked Questions | CoreIdentity</title>
         <meta
           name="description"
-          content="Answers about CoreIdentity, provable AI decision governance, fail-closed enforcement, and post-quantum hardening."
+          content="Answers about Governed AI Operations, delegated authority, what CoreIdentity can enforce, and how outcomes are verified."
         />
       </Helmet>
 
       <section className="pt-4 md:pt-8">
         <div className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">
-          CoreIdentity Development Group
+          CoreIdentity
         </div>
         <h1 className="mt-4 font-serif text-display-xl tracking-tight text-[#151d2a] md:text-display-2xl">
           Frequently Asked Questions
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[#465365]">
-          Practical answers about CoreIdentity, provable AI decision governance, and how a governance
-          substrate differs from autonomy-first AI deployment.
+          Practical answers about Governed AI Operations, the limits you set for agents, and what can be verified when they act.
         </p>
       </section>
 
       <div className="grid gap-5">
-        <FAQCard q="What is institutional trust infrastructure for autonomous systems?">
-          The market does not have an AI problem — it has a trust deficit problem. Institutional trust
-          infrastructure closes that gap: it makes every autonomous AI decision provable. Every action
-          is authorized before it executes, attributed to a verified identity, bounded by codified
-          policy, and recorded in a tamper-evident audit trail. CoreIdentity builds and operates that
-          infrastructure as a governance substrate, not an application bolted on after the fact.
+        <FAQCard q="What is Trust Infrastructure for Autonomous Execution?">
+          It puts the authority you grant into effect as agents work. On supported paths, CoreIdentity evaluates the request against current authority before execution. It keeps the authorization decision separate from the tool’s response and checks the destination for independent evidence where available.
         </FAQCard>
 
         <FAQCard q="What is CoreIdentity's institutional architecture?">
           <div className="space-y-2">
-            <p>Three layers, each adding a guarantee on the one beneath it — every one hardened against current and future threats by construction, not as a separate add-on:</p>
+            <p>Three views describe how execution assurance works within Trust Infrastructure:</p>
             <ul className="list-disc space-y-1 pl-5">
               <li>
                 <Link to="/execution-integrity" className="text-accent hover:text-accent-strong">Execution Integrity</Link>{" "}
-                — every action is provably attributable to a verified identity, at the moment it happens.
+                connects governed requests to the requesting agent and the current grant.
               </li>
               <li>
                 <Link to="/verification-at-scale" className="text-accent hover:text-accent-strong">Verification at Scale</Link>{" "}
-                — policy is proven correct before it activates, and enforced identically every time.
+                tests defined policy behavior before activation and checks current authority when a supported action is requested.
               </li>
               <li>
                 <Link to="/sovereign-assurance" className="text-accent hover:text-accent-strong">Sovereign Assurance</Link>{" "}
-                — authority stays accountable as it is delegated across a fleet, traceable end to end.
+                traces delegated authority across supported connections and defines when to deny, hold, or escalate.
               </li>
             </ul>
             <p>
@@ -81,57 +76,30 @@ export function FAQPage() {
               <li>Policy and decision rights are explicit before execution.</li>
               <li>Approvals are traceable and logged.</li>
               <li>Outputs are attributable and reviewable.</li>
-              <li>When uncertain, the system fails closed and escalates.</li>
+              <li>Without required authority, a governed request cannot proceed. The agreed policy defines when to escalate.</li>
             </ul>
           </div>
         </FAQCard>
 
         <FAQCard q="What is fail-closed, and why do you emphasize it?">
-          Fail-closed means the system defaults to stopping safely rather than guessing. If authority,
-          policy, inputs, or confidence are insufficient, the correct behavior is escalation — so a
-          human can decide. This is the architectural opposite of autonomy-first deployment, where
-          agents proceed unless explicitly told to stop.
+          Fail-closed means a governed request does not proceed if it cannot pass the required checks. A request may be denied or held for human review under the agreed policy. That control applies to actions routed through the supported enforcement path.
         </FAQCard>
 
         <FAQCard q="How does enforcement work at runtime?">
-          Every machine-initiated action is evaluated in milliseconds before it is permitted — checked against identity, intent, and policy boundaries all at once. Any single failure returns a deterministic denial, not a guess. This is{" "}
+          When a supported request reaches the authorization boundary, CoreIdentity checks the agent, requested action, target, and current grant. Missing, expired, or withdrawn authority prevents the governed request from proceeding. This is{" "}
           <Link to="/verification-at-scale" className="text-accent hover:text-accent-strong">Verification at Scale</Link> in practice.
         </FAQCard>
 
-        <FAQCard q="What is post-quantum hardening, and why does it matter now?">
-          <div className="space-y-3">
-            <p>
-              Post-quantum cryptography runs across the full enforcement chain using NIST-finalized
-              algorithms (FIPS 203, 204, and 205). It matters now for two reasons:
-            </p>
-            <ul className="list-disc space-y-2 pl-5">
-              <li>
-                <span className="font-medium text-[#151d2a]">Harvest now, decrypt later.</span> Adversaries
-                collect encrypted data today to decrypt once quantum computers are capable — governance
-                audit trails and identity credentials signed with classical algorithms are already at risk.
-              </li>
-              <li>
-                <span className="font-medium text-[#151d2a]">NIST finalized in August 2024.</span> Federal
-                agencies and contractors face migration deadlines; enterprise governance infrastructure
-                must meet the same bar.
-              </li>
-            </ul>
-          </div>
+        <FAQCard q="Is CoreIdentity certified or independently validated?">
+          Control mapping, internal testing, independent assessment, and certification are different things. CoreIdentity can help teams identify applicable requirements and evaluate controls for a specific workflow. That work does not confer certification, regulatory approval, or a guarantee of compliance.
         </FAQCard>
 
-        <FAQCard q="How are agent credentials protected against future threats?">
-          Every agent credential is issued and verified through a dedicated post-quantum trust
-          authority. Its highest-privilege key is cold-stored and used once, then permanently
-          retired — nothing in production ever holds the authority to mint new trust silently.
-          Revocation is deliberately hard to automate, by design: it requires an explicit,
-          auditable manual action, never a background process.
+        <FAQCard q="What if the agent says it succeeded, but the system disagrees?">
+          An authorization decision tells you what was allowed. A tool response tells you what it reported. Neither replaces evidence from the system where the action was supposed to occur. Where that evidence is missing or conflicts, we leave the outcome unverified.
         </FAQCard>
 
-        <FAQCard q="How is randomness generated for credentials?">
-          Every credential draws on a genuine hardware source of quantum randomness, not a purely
-          software-generated approximation. If that source is ever unavailable, the system degrades
-          gracefully to a strong software fallback rather than halting — availability is never
-          sacrificed for a marginal gain in entropy quality.
+        <FAQCard q="Can you govern actions on any system?">
+          No. We agree on what is covered before deployment. Some integrations can enforce a decision before an action proceeds; others provide monitoring only. If an action is not observable, we do not represent it as monitored or enforced.
         </FAQCard>
 
         <FAQCard q="Are you replacing human positions?">
@@ -146,7 +114,7 @@ export function FAQPage() {
           boundaries, success metrics, evidence requirements, escalation triggers, and termination
           thresholds. If a workflow cannot be governed safely under enforcement constraints, it is
           deferred rather than forced. Start with a{" "}
-          <Link to="/ciag" className="text-accent hover:text-accent-strong">governance architecture review</Link>.
+          <Link to="/advisory/engage" className="text-accent hover:text-accent-strong">conversation with our advisory team</Link>.
         </FAQCard>
       </div>
 

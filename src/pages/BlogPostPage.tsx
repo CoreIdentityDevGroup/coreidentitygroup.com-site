@@ -111,7 +111,7 @@ export default function BlogPostPage() {
     return (
       <div className="cidg-insight-article mx-auto max-w-3xl px-4 py-16">
         <Helmet>
-          <title>{post.title} — CoreIdentity Development Group</title>
+          <title>{post.title} | CoreIdentity</title>
           <meta name="description" content={post.excerpt} />
         </Helmet>
 
@@ -191,6 +191,10 @@ export default function BlogPostPage() {
       <div className="text-sm text-white/40 mb-12 pb-8 border-b border-white/10">
         {localPost.author}
       </div>
+
+      <aside className="my-5 rounded-xl border border-line p-4 text-sm leading-relaxed text-ink-secondary" aria-label="Publication context">
+        This article is preserved as originally published. References to test results, milestones, or deployment status describe the work discussed at publication, not a confirmation of current production availability or independent certification. <Link to="/trust-infrastructure" className="underline">See the current capability scope.</Link>
+      </aside>
 
       <div
         className="cidg-insight-prose"
