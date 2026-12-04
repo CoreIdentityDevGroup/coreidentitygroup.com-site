@@ -26,7 +26,7 @@ export const NAVIGATION_GROUPS: readonly NavigationGroup[] = [
     label: "Advisory",
     columns: 2,
     items: [
-      { to: "/advisory", label: "Advisory Group" },
+      { to: "/advisory", label: "Advisory overview" },
       { to: "/advisory/executive-ai-governance", label: "Executive AI Governance" },
       { to: "/advisory/readiness", label: "Readiness & Assurance" },
       { to: "/advisory/governance-implementation", label: "Governance Implementation" },
@@ -92,7 +92,7 @@ export const FOOTER_NAVIGATION_GROUPS: readonly NavigationGroup[] = [
   {
     label: "Advisory",
     items: [
-      { to: "/advisory", label: "Advisory Group" },
+      { to: "/advisory", label: "Advisory overview" },
       { to: "/advisory/executive-ai-governance", label: "Executive AI Governance" },
       { to: "/advisory/fractional-ai-governance", label: "Fractional AI Governance Office" },
       { to: "/advisory/engage", label: "Engage Advisory" },

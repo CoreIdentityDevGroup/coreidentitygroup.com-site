@@ -6,19 +6,19 @@ export function CoreIdentityAdvisoryGroupPage() {
   return (
     <div>
       <Helmet>
-        <title>CIAG — Provable AI Decision Governance Advisory | CoreIdentity</title>
+        <title>Provable AI Decision Governance Advisory | CoreIdentity</title>
         <meta
           name="description"
-          content="CoreIdentity Advisory Group delivers AI governance frameworks, regulatory compliance roadmaps, and enterprise implementation strategy for regulated organizations deploying agentic AI at scale."
+          content="CoreIdentity provides AI governance frameworks, regulatory compliance roadmaps, and enterprise implementation strategy for regulated organizations deploying agentic AI at scale."
         />
       </Helmet>
 
       <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent mb-3">
-        CoreIdentity Advisory Group
+        Advisory
       </p>
       <PageHero
         title="Your Agents Are Acting. Can You Prove They Acted Within Bounds?"
-        subtitle="When a regulator, auditor, or board asks what your AI agents did — and why — CIAG ensures you have a defensible answer. We work with regulated enterprises to close enforcement gaps, architect governance frameworks, and deploy the audit infrastructure that turns AI liability into AI accountability."
+        subtitle="When a regulator, auditor, or board asks what your AI agents did — and why — CoreIdentity helps ensure you have a defensible answer. We work with regulated enterprises to close enforcement gaps, architect governance frameworks, and deploy the audit infrastructure that turns AI liability into AI accountability."
       />
 
       {/* ── What We Do ─────────────────────────────────────────── */}
@@ -38,7 +38,7 @@ export function CoreIdentityAdvisoryGroupPage() {
             <div className="space-y-2">
               <div className="text-xl font-semibold">Govern Your Existing AI Fleet</div>
               <p className="text-ink-secondary leading-relaxed">
-                For organizations already operating AI agents: CIAG deploys the complete CoreIdentity Governance Infrastructure around your existing fleet — enforcing policy, establishing cryptographic agent identity, and generating the audit evidence your regulators and board require. No replatforming. No agent replacement. Complete governance from day one.
+                For organizations already operating AI agents: CoreIdentity deploys the complete CoreIdentity Governance Infrastructure around your existing fleet — enforcing policy, establishing cryptographic agent identity, and generating the audit evidence your regulators and board require. No replatforming. No agent replacement. Complete governance from day one.
               </p>
             </div>
           </Card>
@@ -56,7 +56,7 @@ export function CoreIdentityAdvisoryGroupPage() {
             <div className="space-y-2">
               <div className="text-xl font-semibold">Regulatory Evidence Automation</div>
               <p className="text-ink-secondary leading-relaxed">
-                Every governed agent action produces a cryptographically signed audit record. CIAG engagements include evidence architecture design so that governance artifacts satisfy EU AI Act, NIST AI RMF, HIPAA, SOX, and SEC reporting requirements automatically.
+                Every governed agent action produces a cryptographically signed audit record. Advisory engagements include evidence architecture design so that governance artifacts satisfy EU AI Act, NIST AI RMF, HIPAA, SOX, and SEC reporting requirements automatically.
               </p>
             </div>
           </Card>
@@ -67,7 +67,7 @@ export function CoreIdentityAdvisoryGroupPage() {
       <Section>
 <SectionTitle>Engagement Model</SectionTitle>
         <p className="text-ink-secondary mb-6 max-w-2xl">
-          Every CIAG engagement follows a structured progression. Each phase builds on the last — establishing governance foundation before expanding to platform deployment and enterprise scale.
+          Every advisory engagement follows a structured progression. Each phase builds on the last — establishing governance foundation before expanding to platform deployment and enterprise scale.
         </p>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           <Card>

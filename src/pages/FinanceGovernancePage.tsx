@@ -93,7 +93,7 @@ export function FinanceGovernancePage() {
           <div className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
             <div className="mb-2 text-lg font-semibold text-ink">Audit-Ready Evidence</div>
             <p className="text-sm leading-relaxed text-ink-secondary">
-              CIAG Phase 0 maps your agents to SOX control families and SEC expectations with a prioritized roadmap your controller and external auditor can rely on.
+              The initial advisory assessment maps your agents to SOX control families and SEC expectations with a prioritized roadmap your controller and external auditor can rely on.
             </p>
           </div>
         </div>

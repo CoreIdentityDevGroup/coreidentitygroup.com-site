@@ -93,7 +93,7 @@ export function ManufacturingGovernancePage() {
           <div className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
             <div className="mb-2 text-lg font-semibold text-ink">Assessment-Ready Evidence</div>
             <p className="text-sm leading-relaxed text-ink-secondary">
-              CIAG Phase 0 maps your agents to CMMC, ITAR, and EAR obligations with a prioritized remediation roadmap your ISSM and program lead can act on.
+              The initial advisory assessment maps your agents to CMMC, ITAR, and EAR obligations with a prioritized remediation roadmap your ISSM and program lead can act on.
             </p>
           </div>
         </div>

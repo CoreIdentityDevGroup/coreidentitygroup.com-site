@@ -52,38 +52,12 @@ export function AboutPage() {
         </Card>
       </section>
 
-      {/* Corporate Structure */}
       <section className="space-y-5">
-        <SectionTitle>Corporate Structure</SectionTitle>
+        <SectionTitle>How We Work</SectionTitle>
         <Card>
-          <div className="space-y-4 text-white/75 leading-relaxed">
-            <p>
-              CoreIdentity Development Group Inc. operates through two dedicated subsidiaries,
-              structured for institutional-grade operations:
-            </p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
-              <div className="p-4 rounded-lg border border-white/10 bg-white/3 space-y-1">
-                <div className="text-sm font-semibold text-white">CoreIdentity Advisory Group</div>
-                <div className="text-xs text-blue-400">Advisory Services</div>
-                <p className="text-xs text-white/55 mt-1">
-                  Governance advisory, CIAG engagements, and enterprise consulting for
-                  regulated and mission-critical AI deployments.
-                </p>
-              </div>
-              <div className="p-4 rounded-lg border border-white/10 bg-white/3 space-y-1">
-                <div className="text-sm font-semibold text-white">CoreIdentity Technologies</div>
-                <div className="text-xs text-blue-400">Governance Architecture & IP</div>
-                <p className="text-xs text-white/55 mt-1">
-                  Governance architecture, intellectual property, and the technical systems
-                  that support production Trust Infrastructure.
-                </p>
-              </div>
-            </div>
-            <p className="text-xs text-white/45 pt-1">
-Our Governance Ecosystem is engineered to perform under continuous adversarial conditions, maintaining institutional control, verifiable accountability, and execution integrity as autonomous systems operate at machine speed.
-              across Security, Post-Quantum, Compliance, Disaster Recovery, and Adversarial suites.
-            </p>
-          </div>
+          <p className="text-white/75 leading-relaxed">
+            CoreIdentity brings executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution together. Our advisory work helps leaders decide what they can delegate. Our technology puts those decisions into practice in the workflows they choose to govern.
+          </p>
         </Card>
       </section>
 

@@ -1,10 +1,10 @@
 {
   "/": {
-    "title": "CoreIdentity | AI Governance & Trust Infrastructure",
-    "description": "Explore CoreIdentity executive AI governance, workforce transformation, and Trust Infrastructure for accountable autonomous execution."
+    "title": "CoreIdentity: Governed AI Operations",
+    "description": "CoreIdentity builds AI workforces that operate within the authority you grant, combining executive advisory and Trust Infrastructure for Autonomous Execution."
   },
   "/trust-infrastructure": {
-    "title": "Trust Infrastructure | CoreIdentity Development Group",
+    "title": "Trust Infrastructure for Autonomous Execution | CoreIdentity",
     "description": "Explore Trust Infrastructure for establishing, delegating, constraining, and verifying institutional authority throughout autonomous execution."
   },
   "/governance-ecosystem": {
@@ -48,40 +48,40 @@
     "description": "Explore workforce capabilities and compose versioned Workforce Packs for Governed Autonomous Transformation."
   },
   "/advisory": {
-    "title": "AI Governance Advisory | CoreIdentity Advisory Group",
-    "description": "CoreIdentity Advisory Group helps institutions establish the governance required to adopt, scale, and govern AI from assisted decisions through autonomous execution."
+    "title": "AI Governance Advisory | CoreIdentity",
+    "description": "CoreIdentity helps institutions establish the governance required to adopt, scale, and govern AI from assisted decisions through autonomous execution."
   },
   "/advisory/executive-ai-governance": {
-    "title": "Executive AI Governance | CoreIdentity Advisory Group",
+    "title": "Executive AI Governance | CoreIdentity",
     "description": "Make AI governance an executive operating capability connecting strategy, authority, risk, controls, assurance, and accountability."
   },
   "/advisory/readiness": {
-    "title": "AI Governance Readiness & Assurance | CoreIdentity Advisory Group",
+    "title": "AI Governance Readiness & Assurance | CoreIdentity",
     "description": "Establish an executive baseline of AI governance maturity, exposure, gaps, and priority actions."
   },
   "/advisory/governance-implementation": {
-    "title": "AI Governance Design & Implementation | CoreIdentity Advisory Group",
+    "title": "AI Governance Design & Implementation | CoreIdentity",
     "description": "Turn AI governance principles into an operating lifecycle with clear authority, controls, evidence, and assurance."
   },
   "/advisory/fractional-ai-governance": {
-    "title": "Fractional AI Governance Office | CoreIdentity Advisory Group",
+    "title": "Fractional AI Governance Office | CoreIdentity",
     "description": "Embedded executive AI governance leadership for institutions that need continuing capability while building their permanent model."
   },
   "/advisory/autonomous-ai-governance": {
-    "title": "Autonomous & Agentic AI Governance | CoreIdentity Advisory Group",
+    "title": "Autonomous & Agentic AI Governance | CoreIdentity",
     "description": "Extend AI governance to delegated machine authority, execution boundaries, continuous assurance, and institutional accountability."
   },
   "/advisory/industries": {
-    "title": "Institutional & Regulated Environments | CoreIdentity Advisory Group",
+    "title": "Institutional & Regulated Environments | CoreIdentity",
     "description": "Executive AI governance for environments where AI decisions and actions carry material institutional consequence."
   },
   "/advisory/insights": {
-    "title": "Executive AI Governance Insights | CoreIdentity Advisory Group",
+    "title": "Executive AI Governance Insights | CoreIdentity",
     "description": "Executive perspectives on AI governance operating models, accountability, assurance, agentic systems, and autonomous execution."
   },
   "/advisory/engage": {
-    "title": "Engage Advisory | CoreIdentity Advisory Group",
-    "description": "Start with the governance problem and discuss your institution's AI governance requirements with CoreIdentity Advisory Group."
+    "title": "Engage Advisory | CoreIdentity",
+    "description": "Start with the governance problem and discuss your institution's AI governance requirements with CoreIdentity."
   },
   "/founders": {
     "title": "Founder's Brief | CoreIdentity",

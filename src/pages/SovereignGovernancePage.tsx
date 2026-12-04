@@ -93,7 +93,7 @@ export function SovereignGovernancePage() {
           <div className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
             <div className="mb-2 text-lg font-semibold text-ink">ATO-Ready Evidence</div>
             <p className="text-sm leading-relaxed text-ink-secondary">
-              CIAG Phase 0 maps your agents to FedRAMP, FISMA, and impact-level control families with a prioritized roadmap your ISSM and authorizing official can act on.
+              The initial advisory assessment maps your agents to FedRAMP, FISMA, and impact-level control families with a prioritized roadmap your ISSM and authorizing official can act on.
             </p>
           </div>
         </div>

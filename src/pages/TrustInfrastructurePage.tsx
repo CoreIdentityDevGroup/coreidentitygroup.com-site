@@ -7,13 +7,13 @@ export function TrustInfrastructurePage() {
   return (
     <div className="cidg-framework-page cidg-framework-expanded">
       <Helmet>
-        <title>Trust Infrastructure | CoreIdentity Development Group</title>
+        <title>Trust Infrastructure for Autonomous Execution | CoreIdentity</title>
         <meta name="description" content="Explore Trust Infrastructure for establishing, delegating, constraining, and verifying institutional authority throughout autonomous execution." />
       </Helmet>
 
       <section className="cidg-framework-hero">
         <p className="cidg-framework-kicker">Foundation</p>
-        <h1>Trust Infrastructure</h1>
+        <h1>Trust Infrastructure for Autonomous Execution</h1>
         <p className="cidg-framework-lead">The institutional foundation for governed autonomous execution.</p>
         <p className="cidg-framework-support">As autonomous systems move from generating information to making decisions and executing actions, institutions require infrastructure capable of governing not only the technology, but the authority under which it operates.</p>
         <p className="cidg-framework-support">CoreIdentity defines Trust Infrastructure as the operational institutional foundation through which authority can be established, delegated, constrained, exercised, verified, and preserved throughout autonomous execution.</p>

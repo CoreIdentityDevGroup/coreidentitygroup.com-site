@@ -93,7 +93,7 @@ export function BFSIGovernancePage() {
           <div className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
             <div className="mb-2 text-lg font-semibold text-ink">Examiner-Ready Evidence</div>
             <p className="text-sm leading-relaxed text-ink-secondary">
-              CIAG Phase 0 maps your agent fleet to SEC, FINRA, OCC, and PCI-DSS obligations and delivers a prioritized enforcement roadmap your risk and compliance functions can defend.
+              The initial advisory assessment maps your agent fleet to SEC, FINRA, OCC, and PCI-DSS obligations and delivers a prioritized enforcement roadmap your risk and compliance functions can defend.
             </p>
           </div>
         </div>

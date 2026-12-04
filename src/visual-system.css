@@ -145,3 +145,11 @@
  .cidg-live-tagline { min-width:0; width:100%; max-width:100%; }
  .cidg-website-banner { grid-template-columns:44px minmax(0,max-content); }
 }
+
+/* Homepage positioning uses the existing platinum / ink palette. */
+.cidg-brand-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin:2rem 0 1.5rem;padding:0}
+.cidg-brand-pillars>div{min-width:0;padding:1.5rem;background:#fff;border:1px solid #dce1e7;border-radius:12px}
+.cidg-brand-pillars dt{color:#172234;font-weight:700;margin:0 0 .5rem}
+.cidg-brand-pillars dd{margin:0;color:#485568;font-size:1rem;line-height:1.65}
+.cidg-brand-close{max-width:68ch;margin:0;color:#172234;line-height:1.6}
+@media(max-width:760px){.cidg-brand-pillars{grid-template-columns:1fr;gap:.8rem}.cidg-brand-pillars>div{padding:1.1rem}}

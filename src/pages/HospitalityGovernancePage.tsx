@@ -93,7 +93,7 @@ export function HospitalityGovernancePage() {
           <div className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
             <div className="mb-2 text-lg font-semibold text-ink">Compliance-Ready Evidence</div>
             <p className="text-sm leading-relaxed text-ink-secondary">
-              CIAG Phase 0 maps your agents to PCI-DSS, GDPR, and residency obligations with a prioritized enforcement roadmap across your properties.
+              The initial advisory assessment maps your agents to PCI-DSS, GDPR, and residency obligations with a prioritized enforcement roadmap across your properties.
             </p>
           </div>
         </div>

@@ -4,7 +4,7 @@ import InstitutionalVisual from "../components/InstitutionalVisual";
 
 // ECOSYSTEM_JOURNEY_20260909
 const journey = [
-  { title: "Establish direction and accountability", owner: "CIAG · Executive AI Governance", text: "Start with institutional objectives, AI readiness, risk, decision rights, and accountable leadership. Define what should be delegated and what must remain under human control.", to: "/advisory/executive-ai-governance", link: "Explore Executive AI Governance" },
+  { title: "Establish direction and accountability", owner: "Executive AI Governance", text: "Start with institutional objectives, AI readiness, risk, decision rights, and accountable leadership. Define what should be delegated and what must remain under human control.", to: "/advisory/executive-ai-governance", link: "Explore Executive AI Governance" },
   { title: "Identify and evaluate the opportunity", owner: "Governed Autonomous Transformation", text: "Identify valuable workflows, document the current operating baseline, and evaluate readiness and economics. Make assumptions, delivery costs, and expected value explicit before committing to a solution.", to: "/advisory", link: "Explore the transformation practice" },
   { title: "Design the workforce", owner: "SmartNation AI Workforce", text: "Match required capabilities with catalog candidates. Compose versioned Workforce Packs, validate suitability with evidence, and assign human owners for judgment, exceptions, and oversight.", to: "/smartnation-ai", link: "Explore SmartNation AI" },
   { title: "Establish authority and controls", owner: "Trust Infrastructure", text: "Define identity, delegated authority, policy boundaries, approvals, escalation, and evidence requirements. Carry those requirements into the operating environment before authorizing deployment.", to: "/trust-infrastructure", link: "Explore Trust Infrastructure" },
@@ -16,8 +16,8 @@ export default function HomePage() {
   return (
     <div className="cidg-platinum-home cidg-home-page">
       <Helmet>
-        <title>CoreIdentity | AI Governance &amp; Trust Infrastructure</title>
-        <meta name="description" content="Explore CoreIdentity executive AI governance, workforce transformation, and Trust Infrastructure for accountable autonomous execution." />
+        <title>CoreIdentity: Governed AI Operations</title>
+        <meta name="description" content="CoreIdentity builds AI workforces that operate within the authority you grant, combining executive advisory and Trust Infrastructure for Autonomous Execution." />
 
 
       </Helmet>
@@ -25,18 +25,26 @@ export default function HomePage() {
       <section className="cidg-ecosystem-hero" aria-labelledby="cidg-platinum-title">
         <div className="cidg-ecosystem-hero-copy">
           <p className="cidg-ecosystem-eyebrow">CoreIdentity · Making Autonomy Trustworthy</p>
-          <h1 id="cidg-platinum-title">Start with executive direction.<br />Build toward governed autonomy.</h1>
-          <p className="cidg-ecosystem-lead">Your institution’s priorities come first. CoreIdentity Advisory Group (CIAG) helps leaders establish the strategy, accountability, and Executive AI Governance needed to move forward.</p>
-          <p>From that foundation, we evaluate the opportunity, design the workforce with SmartNation AI, and connect authority and controls through Trust Infrastructure—carrying governance into deployment, operation, and improvement.</p>
-          <Link to="/advisory/engage" className="cidg-platinum-primary">Start with CIAG <span aria-hidden="true">→</span></Link>
+          <h1 id="cidg-platinum-title">CoreIdentity: <br />Governed AI Operations</h1>
+          <p className="cidg-ecosystem-lead">We build AI workforces that operate within the authority you grant.</p>
+          <Link to="/advisory/engage" className="cidg-platinum-primary">Talk to our advisory team <span aria-hidden="true">→</span></Link>
         </div>
         <div className="cidg-ecosystem-hero-art">
           <InstitutionalVisual src="/images/visuals/trust-infrastructure-3d.webp" alt="The institutional control foundation supporting CoreIdentity’s transformation journey." className="cidg-ecosystem-hero-image" priority />
           <p>Executive direction.<br />Workforce capability.<br />Institutional control.</p>
         </div>
         <ol className="cidg-ecosystem-path" aria-label="The ecosystem journey">
-          {['CIAG & Executive AI Governance', 'Opportunity & workforce design', 'Trust Infrastructure & deployment', 'Assurance & improvement'].map((label, index) => <li key={label}><span>0{index + 1}</span>{label}</li>)}
+          {['Executive advisory', 'Opportunity & workforce design', 'Trust Infrastructure & deployment', 'Assurance & improvement'].map((label, index) => <li key={label}><span>0{index + 1}</span>{label}</li>)}
         </ol>
+      </section>
+      <section className="cidg-platinum-shift cidg-journey cidg-brand-positioning" aria-labelledby="authority-title">
+        <h2 id="authority-title">Delegating Work Doesn’t Delegate Authority</h2>
+        <dl className="cidg-brand-pillars">
+          <div><dt>What</dt><dd>We bring executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution together to deliver a complete AI operation that works with the systems you already use.</dd></div>
+          <div><dt>Why</dt><dd>When agents act on your behalf, you’re still accountable for what they do. Approving an agent for use doesn’t authorize every action it might take.</dd></div>
+          <div><dt>How</dt><dd>We help you decide which work to delegate, which decisions stay with people, and how to put those rules into effect before the workforce goes live.</dd></div>
+        </dl>
+        <p className="cidg-brand-close"><strong>You set the limits. We enforce them as your agents work and let you verify what they did under your authority.</strong></p>
       </section>
       {/* NVIDIA_INCEPTION_MEMBERSHIP_202610 */}
       <section className="cidg-inception-membership" aria-labelledby="nvidia-inception-title">
@@ -59,7 +67,7 @@ export default function HomePage() {
       <section className="cidg-platinum-shift cidg-journey" aria-labelledby="journey-title">
         <p className="cidg-platinum-kicker">Governed Autonomous Transformation</p>
         <h2 id="journey-title">Follow the work from advisory to accountable execution.</h2>
-        <p className="cidg-journey-intro">Begin with CIAG and Executive AI Governance. Establish the business case, compose the workforce, and put authority and controls in place before deployment. Continue with oversight and evidence as the workforce operates. Each stage informs the next; governance remains active throughout.</p>
+        <p className="cidg-journey-intro">Begin with executive advisory. Establish the business case, compose the workforce, and put authority and controls in place before deployment. Continue with oversight and evidence as the workforce operates. Each stage informs the next; governance remains active throughout.</p>
         <ol className="cidg-journey-grid">
           {journey.map((step, index) => <li key={step.title}>
             <span className="cidg-journey-number" aria-hidden="true">0{index + 1}</span>
@@ -74,12 +82,12 @@ export default function HomePage() {
         <div>
           <p className="cidg-platinum-kicker">The foundation supporting the journey</p>
           <h2 id="ecosystem-foundation-title">Put institutional direction into practice.</h2>
-          <p>Trust Infrastructure is the foundation for establishing, delegating, constraining, exercising, verifying, and preserving authority. Autonomous Execution Governance (AEG) provides the doctrine for governing execution in motion. The Institutional Chain of Legitimacy connects institutional authority, delegated action, evidence, and accountability.</p>
+          <p>Trust Infrastructure for Autonomous Execution is the foundation for establishing, delegating, constraining, exercising, verifying, and preserving authority. Autonomous Execution Governance (AEG) provides the doctrine for governing execution in motion. The Institutional Chain of Legitimacy connects institutional authority, delegated action, evidence, and accountability.</p>
           <Link to="/trust-infrastructure">Understand the foundation →</Link>
         </div>
         <div className="cidg-journey-support">
           <h3>Carry evidence back to leadership</h3>
-          <p><strong>CIAG</strong> helps leadership use operating evidence to reassess priorities, accountability, and the next phase of transformation.</p>
+          <p><strong>Executive advisory</strong> helps leadership use operating evidence to reassess priorities, accountability, and the next phase of transformation.</p>
           <p><strong>SmartNation AI</strong> supports workforce composition as requirements change. Our transformation practice compares recorded outcomes with the original business case to guide the next phase of work.</p>
           <p><strong>Implementation and ongoing governance</strong> connect workforce capabilities with your institution’s systems, operating requirements, and accountable leadership.</p>
           <p><strong>CoreIdentity governance</strong> establishes authority and control requirements. Deployment depends on the relevant operating integrations; a catalog selection or approved business case alone does not constitute a live deployment.</p>

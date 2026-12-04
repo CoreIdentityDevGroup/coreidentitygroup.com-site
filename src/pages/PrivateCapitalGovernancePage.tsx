@@ -93,7 +93,7 @@ export function PrivateCapitalGovernancePage() {
           <div className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
             <div className="mb-2 text-lg font-semibold text-ink">Examiner- and LP-Ready Evidence</div>
             <p className="text-sm leading-relaxed text-ink-secondary">
-              CIAG Phase 0 maps your agents to SEC, FINRA, and fiduciary obligations with a prioritized roadmap your CCO and operating partners can defend.
+              The initial advisory assessment maps your agents to SEC, FINRA, and fiduciary obligations with a prioritized roadmap your CCO and operating partners can defend.
             </p>
           </div>
         </div>
