@@ -26,7 +26,7 @@ export default function MarketWorkflowPage({ market }: { market: MarketWorkflowK
         <p className="max-w-3xl leading-relaxed text-ink-secondary">Enforcement applies to supported actions routed through the agreed controls. Requirements and integrations are confirmed for each engagement. A CoreIdentity assessment is not a certification, accreditation, or legal determination.</p>
         <div className="flex flex-wrap gap-3 pt-2">
           <Link to="/advisory/engage" className="inline-flex rounded-xl bg-accent px-5 py-2.5 text-sm font-semibold text-carbon">Talk to our advisory team</Link>
-          <Link to="/governance-console" className="inline-flex rounded-xl border border-line px-5 py-2.5 text-sm font-medium text-ink">Explore the illustrative console</Link>
+          <Link to="/trust-infrastructure" className="inline-flex rounded-xl border border-line px-5 py-2.5 text-sm font-medium text-ink">See how the controls work</Link>
         </div>
       </section>
     </div>

@@ -23,7 +23,6 @@ export const NAVIGATION_GROUPS: readonly NavigationGroup[] = [
   {
     label: "How it works",
     items: [
-      { to: "/governance-console", label: "Illustrative Governance Console" },
       { to: "/trust-infrastructure", label: "Trust Infrastructure" },
       { to: "/platform", label: "Governance architecture" },
       { to: "/advisory/readiness", label: "First engagement" },
@@ -76,7 +75,6 @@ export const FOOTER_NAVIGATION_GROUPS: readonly NavigationGroup[] = [
       { to: "/trust-infrastructure", label: "Trust Infrastructure" },
       { to: "/governance-ecosystem", label: "Governance Ecosystem" },
       { to: "/platform", label: "Governance Architecture" },
-      { to: "/governance-console", label: "Governance Console" },
     ],
   },
   {

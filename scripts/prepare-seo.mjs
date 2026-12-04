@@ -11,6 +11,6 @@ try{
  const catalog={};const titles=new Set();
  for(const path of paths){const r=await renderPage(path);const title=decode(r.title.replace(/<[^>]+>/g,''));const description=decode(r.meta.match(/name="description" content="([^"]*)"/)?.[1]||'');if(!description)throw Error('Missing description: '+path);if(titles.has(title))throw Error('Duplicate title: '+title);titles.add(title);catalog[path]={title,description};}
  writeFileSync('src/data/searchMetadata.json',JSON.stringify(catalog,null,2)+'\n');
- writeFileSync('public/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+paths.filter(p=>p!=='/founders').map(p=>'  <url><loc>https://coreidentitygroup.com'+p+'</loc></url>').join('\n')+'\n</urlset>\n');
+ writeFileSync('public/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+paths.filter(p=>p!=='/founders'&&p!=='/governance-console').map(p=>'  <url><loc>https://coreidentitygroup.com'+p+'</loc></url>').join('\n')+'\n</urlset>\n');
  console.log('Prepared unique metadata for '+paths.length+' routes.');
 }finally{}

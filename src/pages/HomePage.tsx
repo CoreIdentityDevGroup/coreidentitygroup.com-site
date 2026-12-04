@@ -44,7 +44,6 @@ export default function HomePage() {
           <li><p className="cidg-platinum-kicker">02 · Govern each action</p><h3>Allow the route. Stop the payment.</h3><p>The authorization check allows the review task. If the agent tries to release a payment through the governed workflow, the check denies it.</p></li>
           <li><p className="cidg-platinum-kicker">03 · Verify the result</p><h3>Check the business system.</h3><p>A separate read confirms the review task exists in the work queue. If a supported system can’t confirm the result, it stays unverified.</p></li>
         </ol>
-        <p className="cidg-brand-close"><Link to="/governance-console" className="underline underline-offset-4">Try the illustrative Governance Console →</Link></p>
       </section>
       <section className="cidg-platinum-ecosystem" aria-labelledby="start-title">
         <div>

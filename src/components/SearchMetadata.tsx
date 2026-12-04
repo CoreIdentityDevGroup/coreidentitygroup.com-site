@@ -22,7 +22,7 @@ export default function SearchMetadata(){
  return <Helmet>
  {defaults&&<title>{defaults[0]}</title>}{defaults&&<meta name="description" content={defaults[1]}/>}
  <link rel="canonical" href={canonical}/>
- <meta name="robots" content={path==='/founders'?'noindex, nofollow':'index, follow, max-image-preview:large'}/>
+ <meta name="robots" content={(path==='/founders'||path==='/governance-console')?'noindex, nofollow':'index, follow, max-image-preview:large'}/>
  <meta property="og:site_name" content="CoreIdentity"/><meta property="og:locale" content="en_US"/>
  <meta property="og:type" content={path.startsWith('/blog/')?'article':'website'}/>
  <meta property="og:url" content={canonical}/><meta property="og:title" content={title}/><meta property="og:description" content={description}/>
