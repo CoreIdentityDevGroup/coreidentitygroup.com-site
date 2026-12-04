@@ -78,7 +78,7 @@ export function PortfolioPage() {
             <Link
               key={l.id}
               to={l.to}
-              className="cidg-card flex flex-col rounded-2xl border border-line bg-carbon-panel p-6 transition hover:border-accent/40"
+              className="cidg-card flex flex-col rounded-2xl border border-line cidg-readable-card p-6 transition hover:border-accent/40"
             >
               <div className="mb-2 flex items-center gap-2">
                 <span className="grid h-9 w-9 place-items-center rounded-lg border border-accent/30 bg-accent/5 font-serif text-lg text-accent">
@@ -107,7 +107,7 @@ export function PortfolioPage() {
         />
         <div className="grid gap-4 md:grid-cols-2">
           {PRODUCTS.map((p) => (
-            <div key={p.name} className="cidg-card rounded-2xl border border-line bg-carbon-panel p-6">
+            <div key={p.name} className="cidg-card rounded-2xl border border-line cidg-readable-card p-6">
               <div className="text-xs font-semibold uppercase tracking-widest text-accent">{p.tag}</div>
               <h3 className="mt-2 font-serif text-xl text-ink">{p.name}</h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-secondary">{p.body}</p>

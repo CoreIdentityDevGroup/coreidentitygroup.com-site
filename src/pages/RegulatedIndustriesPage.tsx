@@ -13,7 +13,7 @@ export function RegulatedIndustriesPage() {
       </header>
       <section className="grid gap-4 md:grid-cols-2 lg:grid-cols-3" aria-label="Illustrative industry workflows">
         {(Object.keys(marketWorkflows) as MarketWorkflowKey[]).map((key) => (
-          <Link key={key} to={`/governance/${key}`} className="cidg-card flex h-full flex-col rounded-2xl border border-line bg-carbon-panel p-6 transition hover:border-accent/40">
+          <Link key={key} to={`/governance/${key}`} className="cidg-card flex h-full flex-col rounded-2xl border border-line cidg-readable-card p-6 transition hover:border-accent/40">
             <h2 className="font-serif text-xl text-ink">{marketWorkflows[key].name}</h2>
             <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-secondary">{marketWorkflows[key].task}</p>
             <span className="mt-4 text-sm font-medium text-accent">See an example →</span>

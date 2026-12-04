@@ -122,7 +122,7 @@ export function FAQPage() {
       <div>
         <Link
           to="/contact"
-          className="inline-flex items-center justify-center rounded-xl bg-accent px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent-strong"
+          className="inline-flex items-center justify-center rounded-xl cidg-readable-cta px-6 py-3 text-sm font-semibold transition"
         >
           Contact us
         </Link>

@@ -26,7 +26,7 @@ export function SmartNationAIPage() {
         <SectionTitle>Part of Governed AI Operations</SectionTitle>
         <p className="text-white/70 max-w-3xl leading-relaxed">CoreIdentity advisory helps teams choose a workflow and define what people still need to approve. SmartNation AI helps compose the workforce. Trust Infrastructure for Autonomous Execution connects approved authority to supported actions when the workflow is deployed.</p>
         <p className="text-white/70 max-w-3xl leading-relaxed">Catalog entries are capability records, not proof of a live deployment, certification, or measured performance. Deployment and operating results require their own evidence.</p>
-        <div className="flex flex-wrap gap-5"><Link to="/advisory" className="text-blue-300 underline">Explore advisory</Link><a href="https://portal.coreidentitygroup.com/#/smartnation" className="text-blue-300 underline">Open the SmartNation catalog</a></div>
+        <div className="flex flex-wrap gap-5"><Link to="/advisory" className="cidg-readable-link underline">Explore advisory</Link><a href="https://portal.coreidentitygroup.com/#/smartnation" className="cidg-readable-link underline">Open the SmartNation catalog</a></div>
       </section>
     </div>
   );

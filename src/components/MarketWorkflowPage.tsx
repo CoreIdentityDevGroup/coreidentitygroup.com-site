@@ -12,7 +12,7 @@ export default function MarketWorkflowPage({ market }: { market: MarketWorkflowK
         <h1 className="font-serif text-display-xl md:text-display-2xl tracking-tight leading-tight text-ink">{item.title}</h1>
         <p className="max-w-3xl text-lg leading-relaxed text-ink-secondary">CoreIdentity combines executive advisory, AI workforces, and Trust Infrastructure for Autonomous Execution. We start with the work you want to delegate and the authority your institution chooses to grant.</p>
       </header>
-      <section className="rounded-3xl border border-line bg-carbon-panel p-6 md:p-8" aria-labelledby="market-example">
+      <section className="rounded-3xl border border-line cidg-readable-card p-6 md:p-8" aria-labelledby="market-example">
         <p className="text-xs font-semibold uppercase tracking-widest text-accent">Illustrative workflow · Not a customer deployment</p>
         <h2 className="mt-2 font-serif text-display-md text-ink" id="market-example">{item.task}</h2>
         <dl className="mt-6 grid gap-5 md:grid-cols-2">

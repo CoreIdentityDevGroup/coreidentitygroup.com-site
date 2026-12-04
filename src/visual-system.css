@@ -67,14 +67,22 @@
 #main-content .cidg-framework-page.cidg-framework-expanded .cidg-framework-hero h1{font-size:clamp(2.1rem,3.8vw,3.5rem)!important;line-height:1.12!important}
 #main-content .cidg-resources-hero,#main-content .cidg-resources-grid{width:100%;max-width:none;box-sizing:border-box;padding-inline:var(--site-inset)}
 #main-content .cidg-resources-hero{padding-block:var(--site-section)}
-#main-content .cidg-resources-engage{width:min(var(--site-content),calc(100% - var(--site-gutter)*2));max-width:none;box-sizing:border-box;padding:1.75rem;margin-bottom:var(--site-section)}
+/* The Resources callout is a dark surface inside a light page; pin both
+   its text colors and its inset instead of inheriting the light-page reset. */
+#main-content .cidg-resources-page>.cidg-resources-engage{width:100%;max-width:none;box-sizing:border-box;padding:clamp(1.25rem,3vw,2.5rem);margin-bottom:var(--site-section);align-items:center}
+#main-content .cidg-resources-page>.cidg-resources-engage>div{min-width:0}
+#main-content .cidg-resources-engage h2{color:#f4f4f0}
+#main-content .cidg-resources-engage p{color:#d4dce7}
+#main-content .cidg-resources-engage .cidg-framework-kicker{color:#c4cbd4!important}
+#main-content .cidg-resources-engage .cidg-framework-kicker::before{background:#aeb8c8}
+#main-content .cidg-resources-engage a{color:#fff;white-space:normal;overflow-wrap:anywhere}
 #main-content .cidg-insights-index{width:min(var(--site-content),calc(100% - var(--site-gutter)*2));margin-inline:auto;padding-block:var(--site-section)}
 #main-content .cidg-insights-index>p{max-width:72ch}
 #main-content .cidg-insights-index article{padding:1.5rem;border-radius:12px}
 #main-content .cidg-insights-index article h2,#main-content .cidg-resources-grid article h2{font-size:clamp(1.25rem,1.8vw,1.6rem);line-height:1.35}
 #main-content .cidg-insight-article{max-width:800px;padding-inline:var(--site-gutter)}
 #main-content .cidg-insight-article p,#main-content .cidg-insight-article li{line-height:1.8}
-@media(max-width:640px){#main-content .cidg-resources-grid{grid-template-columns:1fr}#main-content .cidg-resources-engage{flex-direction:column;align-items:start}}
+@media(max-width:640px){#main-content .cidg-resources-grid{grid-template-columns:1fr}#main-content .cidg-resources-page>.cidg-resources-engage{display:flex;flex-direction:column;align-items:start;gap:1rem}}
 
 /* Keep page identification readable from the first paint. */
 #main-content h1,#main-content .cidg-framework-hero>*,#main-content .cidg-ecosystem-hero-copy>*{animation:none;opacity:1;transform:none}
@@ -161,3 +169,24 @@
 .cidg-workflow-steps h3{margin:.5rem 0;color:#172234;font-size:1.25rem}
 .cidg-workflow-steps p:not(.cidg-platinum-kicker){margin:0;color:#485568;line-height:1.65}
 @media(max-width:760px){.cidg-workflow-steps>li{padding:1.1rem}}
+
+/* Contrast tokens are scoped by surface, including smaller labels and links. */
+.cidg-platinum-site{--experience-accent:#765c36}
+#main-content .cidg-brand-workflow .cidg-platinum-kicker,
+#main-content .cidg-inception-copy .cidg-platinum-kicker,
+#main-content .cidg-inception-legal,
+#main-content .cidg-framework-statement > p,
+#main-content .cidg-ecosystem-interpretation > .cidg-framework-kicker,
+#main-content .cidg-framework-qualification,
+#main-content .cidg-article-meta{color:#535e6e!important}
+#main-content .cidg-markets-hero .cidg-markets-kicker,
+#main-content .cidg-market-number{color:#765c36}
+#main-content .cidg-markets-close .cidg-markets-kicker{color:#d9c4a0}
+#main-content .cidg-readable-card{background:#f5f7fa}
+#main-content .cidg-readable-link{color:#244b75}
+#main-content .cidg-readable-cta{background:#23364f;color:#fff}
+#main-content .cidg-readable-cta:hover{background:#15243b}
+#main-content .gic-root{background:#10131a;border-radius:12px;padding:clamp(1rem,3vw,2rem)}
+#main-content .gic-root h1{color:#f4f4f0}
+#main-content .cidg-framework-qualification{opacity:1}
+#main-content .cidg-readable-card .text-ink-muted{color:#535e6e!important}

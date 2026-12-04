@@ -68,9 +68,9 @@ export default function BlogIndexPage() {
           {posts.map((post) => (
             <article
               key={post._id}
-              className="rounded-2xl border border-white/10 bg-black/30 p-8"
+              className="rounded-2xl border border-line cidg-readable-card p-8"
             >
-              <div className="text-xs text-white/40 tracking-widest mb-3">
+              <div className="text-xs cidg-article-meta tracking-widest mb-3">
                 {new Date(post.publishedAt).toLocaleDateString("en-US", {
                   year: "numeric",
                   month: "long",
@@ -90,7 +90,7 @@ export default function BlogIndexPage() {
                 {post.excerpt}
               </p>
               <div className="flex items-center justify-between flex-wrap gap-4">
-                <span className="text-xs text-white/35">{post.author}</span>
+                <span className="text-xs cidg-article-meta">{post.author}</span>
                 <Link
                   to="/blog/$slug"
                   params={{ slug: post.slug }}
