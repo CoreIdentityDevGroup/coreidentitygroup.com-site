@@ -78,7 +78,7 @@ export function TrustInfrastructurePage() {
       <section className="cidg-framework-behaviors scroll-mt-28" id="post-quantum-hardening" aria-labelledby="post-quantum-hardening-title">
         <p className="cidg-framework-kicker">Cryptographic assurance</p>
         <h2 id="post-quantum-hardening-title">Post-Quantum Hardening</h2>
-        <p>CoreIdentity uses post-quantum cryptography to strengthen how it verifies AI agent identities, detects changes to signed governance records, and protects data exchanged over supported connections.</p>
+        <p>CoreIdentity has implemented three post-quantum protections in software: ML-DSA-65 for agent certificates and signed audit roots, SLH-DSA-128s for signing selected catalog records, and ML-KEM-768 for establishing keys that protect exchanged data.</p>
         <p><strong>What we verified:</strong> In a live diagnostic, we verified a registered agent certificate and rejected an altered copy. That check confirmed the certificate verification behavior, not coverage across every deployment.</p>
       </section>
 
