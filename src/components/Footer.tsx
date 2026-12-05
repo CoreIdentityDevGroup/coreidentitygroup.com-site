@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="cidg-platinum-footer-grid">
         <div className="cidg-platinum-footer-brand">
           <Link to="/" className="cidg-platinum-footer-lockup" aria-label="CoreIdentity home">
-            <img className="cidg-split-lockup" src="/images/brand/split-orbit-lockup.webp" width="720" height="220" loading="lazy" alt="" />
+            <img className="cidg-split-lockup" src="/images/brand/split-orbit-footer.webp" width="720" height="212" loading="lazy" alt="" />
           </Link>
 
           <p>

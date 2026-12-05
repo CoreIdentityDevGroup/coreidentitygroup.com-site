@@ -286,3 +286,18 @@
 #main-content .cidg-framework-page .cidg-framework-statement strong{color:#142033!important}
 #main-content .cidg-framework-page .cidg-framework-next p{color:#42546c!important}
 #main-content .bg-accent{color:#fff!important}
+
+/* Final surface and closing rhythm polish. */
+.cidg-platinum-header.cidg-unified-header,.cidg-platinum-header.cidg-unified-header .cidg-platinum-menu,
+.cidg-platinum-header.cidg-unified-header .cidg-nav-dropdown-panel{background:#0d203c!important}
+#main-content .advisory-site .advisory-section.is-dark,#main-content .advisory-site .advisory-closing{background:#0d203c!important;color:#f7f9fc}
+#main-content .advisory-site .advisory-section.is-dark .advisory-cards article{background:#152e50!important;border-color:#446385!important}
+#main-content .advisory-site .advisory-section.is-dark :is(h2,h3),#main-content .advisory-site .advisory-closing h2{color:#f7f9fc!important}
+#main-content .advisory-site .advisory-section.is-dark p{color:#dce5f1!important}
+#main-content .advisory-site .advisory-section.is-dark .advisory-eyebrow{color:#20b8ff!important}
+#main-content .cidg-home-page>section.cidg-platinum-closing{padding-block:clamp(1.35rem,3.25vw,2.85rem);min-height:0;text-align:left;align-items:flex-start;justify-items:start;gap:.8rem}
+#main-content .cidg-home-page .cidg-platinum-closing h2{width:auto;max-width:none;margin:0;font-size:clamp(.8125rem,3.72vw,2.65rem)!important;line-height:1.16!important;letter-spacing:-.03em!important;white-space:nowrap;text-wrap:nowrap;text-align:left}
+#main-content .cidg-home-page .cidg-platinum-closing p{margin:0;text-align:left}
+#main-content .cidg-home-page .cidg-platinum-closing a{align-self:flex-start;justify-self:start;margin-inline:0}
+.cidg-platinum-footer .cidg-split-lockup{mix-blend-mode:normal;background:transparent!important}
+
