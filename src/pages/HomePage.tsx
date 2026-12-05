@@ -19,12 +19,12 @@ export default function HomePage() {
             <Link to="/advisory/engage" className="cidg-platinum-primary">Talk to our advisory team <span aria-hidden="true">→</span></Link>
           </div>
         </div>
-        <section id="governed-workflow" className="cidg-governed-path" aria-label="Illustrative invoice workflow">
-          <p className="cidg-governed-path-title">Illustrative workflow · Invoice review</p>
+        <section id="governed-workflow" className="cidg-governed-path" aria-label="Governed workflow">
+          <p className="cidg-governed-path-title">How governed work happens</p>
           <ol>
-            <li><span aria-hidden="true">01</span><div><strong>Set the limits</strong><p>Let the agent route an incomplete invoice for review. Payment approval stays with people.</p></div></li>
-            <li><span aria-hidden="true">02</span><div><strong>Route it. Don’t pay it.</strong><p>The workflow allows the agent to create the review task and blocks a payment attempt.</p></div></li>
-            <li><span aria-hidden="true">03</span><div><strong>Verify the outcome</strong><p>Confirm the task exists in the finance work queue. Without that confirmation, the result stays unverified.</p></div></li>
+            <li><span aria-hidden="true">01</span><div><strong>Set the limits</strong><p>Choose what agents can do and which decisions still need human approval.</p></div></li>
+            <li><span aria-hidden="true">02</span><div><strong>Govern the action</strong><p>Check each action against the authority granted before it goes through.</p></div></li>
+            <li><span aria-hidden="true">03</span><div><strong>Verify the outcome</strong><p>Verify the result in the connected system when it can be confirmed. Otherwise, mark it unverified.</p></div></li>
           </ol>
         </section>
       </section>
