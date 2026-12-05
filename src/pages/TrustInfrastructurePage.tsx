@@ -75,6 +75,22 @@ export function TrustInfrastructurePage() {
         <p>On a supported path, the authorization decision records whether the agent was allowed to act. The tool response records what the tool reported. If the connected system can independently confirm the result, that confirmation is captured separately. If it cannot, the outcome remains unverified.</p>
       </section>
 
+      <section className="cidg-framework-behaviors scroll-mt-28" id="post-quantum-hardening" aria-labelledby="post-quantum-hardening-title">
+        <p className="cidg-framework-kicker">Cryptographic assurance</p>
+        <h2 id="post-quantum-hardening-title">Post-Quantum Hardening</h2>
+        <p>When an AI agent acts for an organization, the organization needs to trust the agent’s identity, the evidence it leaves behind, and the connection carrying the data. Trust Infrastructure for Autonomous Execution addresses each of those separately. It uses post-quantum cryptography on conventional hardware, not quantum computing.</p>
+        <dl className="cidg-framework-definition-list">
+          <div><dt>Agent identity</dt><dd>ML-DSA-65 (FIPS 204) is the reference design for signing and verifying agent identities. A valid signature identifies the signer; authorization still determines what the agent may do.</dd></div>
+          <div><dt>Governance evidence</dt><dd>SLH-DSA-128s (FIPS 205) is the reference design for signing retained governance evidence so alterations can be detected. A signature protects the record’s integrity; it does not establish that the action succeeded.</dd></div>
+          <div><dt>Protected communications</dt><dd>ML-KEM-768 (FIPS 203) is the reference design for establishing shared keys used to protect data in transit on supported connections. It does not sign records or determine how keys are stored.</dd></div>
+        </dl>
+        <h3>What we have tested</h3>
+        <p>Controlled engineering tests have exercised agent identity signatures, signed evidence verification, and post-quantum key establishment. Those tests do not establish which cryptographic protections are active in a particular customer deployment or whether any cryptographic module is validated. We confirm coverage and key custody for each environment before making those claims.</p>
+        <h3>Changing algorithms without losing the evidence</h3>
+        <p>Cryptographic agility means being able to change an approved algorithm or key without interrupting the governed workflow or losing the ability to verify older records. Our next validation step is a measured staging rehearsal: verify evidence before and after the change, confirm supported connections continue to work, and demonstrate a safe rollback. See <a className="font-semibold underline underline-offset-4" href="https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final">NIST’s guidance on cryptographic agility</a>.</p>
+        <p><a className="font-semibold underline underline-offset-4" href="https://csrc.nist.gov/Projects/post-quantum-cryptography">Read NIST’s post-quantum cryptography guidance</a></p>
+      </section>
+
       <section className="cidg-framework-next">
         <p>Trust Infrastructure carries institutional governance through execution. Institutional Intelligence enables the institution to understand what is occurring within that governed environment.</p>
         <Link to="/intelligence">Explore Institutional Intelligence →</Link>

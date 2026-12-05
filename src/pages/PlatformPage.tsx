@@ -16,7 +16,7 @@ const TIMELINE: { phase: string; title: string; detail: string }[] = [
   { phase: "Foundation", title: "Identity & authorization", detail: "A verifiable identity and a deterministic, fail-closed authorization boundary were established first — nothing else in the architecture is meaningful without this." },
   { phase: "Enforcement", title: "Policy, orchestration & evidence", detail: "Policy enforcement and governed coordination are designed to record the authorization decision and the evidence available for the action." },
   { phase: "Verification", title: "Policy verification", detail: "Verify selected policy properties and test in-scope, out-of-scope, and revoked requests before relying on a governed workflow." },
-  { phase: "Hardening", title: "Post-quantum design", detail: "The architecture considers post-quantum approaches for identity, evidence, and transport. Algorithm selection is not evidence of implementation on a specific path or of module validation." },
+  { phase: "Hardening", title: "Post-Quantum Hardening", detail: "See how we approach agent identity, signed governance evidence, and protected communications, and what we have tested." },
   { phase: "Scale", title: "Governed connectivity & consensus", detail: "Confirm approved connection points and supported tools. If an action cannot be mediated, disclose the visibility gap rather than representing it as controlled." },
 ];
 
@@ -104,6 +104,7 @@ export function PlatformPage() {
                 <div className="text-xs font-semibold uppercase tracking-[0.18em] text-[#6E6C66]">{t.phase}</div>
                 <div className="font-serif text-lg text-[#151d2a]">{t.title}</div>
                 <p className="mt-1 text-sm leading-relaxed text-[#465365]">{t.detail}</p>
+                {t.phase === "Hardening" && <a className="mt-2 inline-block text-sm font-semibold text-[#1555D6] underline underline-offset-4" href="/trust-infrastructure#post-quantum-hardening">Explore Post-Quantum Hardening →</a>}
               </div>
             </li>
           ))}
