@@ -25,7 +25,7 @@
 #main-content .cidg-platinum-ecosystem{background:#182333;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem;align-items:start}
 #main-content .cidg-platinum-ecosystem h2,#main-content .cidg-platinum-ecosystem h3{color:#fff}
 #main-content .cidg-platinum-ecosystem p{color:#d4dce7}
-#main-content .cidg-platinum-ecosystem a{color:#e9d4ac}
+#main-content .cidg-platinum-ecosystem a{color:#dce5f1}
 #main-content .cidg-platinum-ecosystem .cidg-platinum-kicker{color:#c4cbd4}
 #main-content .cidg-journey-support{padding:1.5rem;border-color:#536175}
 #main-content .cidg-platinum-closing{min-height:0;gap:1.5rem}
@@ -58,7 +58,7 @@
 #main-content .cidg-interior-frame .cidg-card{border-radius:12px}
 /* Native text and controls remain usable at small widths and browser zoom. */
 #main-content :where(input,select,textarea){font-size:1rem}
-#main-content :where(a,button):focus-visible{outline:3px solid #9a783f;outline-offset:4px}
+#main-content :where(a,button):focus-visible{outline:3px solid #1555d6;outline-offset:4px}
 @media(max-width:900px){#main-content .cidg-ecosystem-hero{grid-template-columns:minmax(0,1fr) 180px;gap:1.75rem}#main-content .cidg-ecosystem-hero-art{max-width:180px}#main-content .cidg-platinum-ecosystem{grid-template-columns:1fr}#main-content .advisory-lifecycle{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.cidg-platinum-site{--site-gutter:20px}#main-content .cidg-ecosystem-hero{grid-template-columns:1fr}#main-content .cidg-ecosystem-hero-art{max-width:100%}#main-content .cidg-ecosystem-hero-image{max-width:110px}#main-content .cidg-ecosystem-hero-image img{max-height:100px}#main-content .cidg-ecosystem-path{grid-template-columns:1fr 1fr;gap:1rem}#main-content .cidg-journey-grid{grid-template-columns:1fr}#main-content .cidg-journey-grid h3,#main-content .cidg-journey-owner{min-height:0}#main-content .advisory-cards{grid-template-columns:1fr}#main-content .advisory-lifecycle{grid-template-columns:1fr 1fr}#main-content .cidg-framework-page .cidg-platinum-visual img{max-height:400px}}
 @media(prefers-reduced-motion:reduce){.cidg-platinum-site *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
@@ -171,7 +171,7 @@
 @media(max-width:760px){.cidg-workflow-steps>li{padding:1.1rem}}
 
 /* Contrast tokens are scoped by surface, including smaller labels and links. */
-.cidg-platinum-site{--experience-accent:#765c36}
+.cidg-platinum-site{--experience-accent:#1555d6}
 #main-content .cidg-brand-workflow .cidg-platinum-kicker,
 #main-content .cidg-inception-copy .cidg-platinum-kicker,
 #main-content .cidg-inception-legal,
@@ -180,13 +180,13 @@
 #main-content .cidg-framework-qualification,
 #main-content .cidg-article-meta{color:#535e6e!important}
 #main-content .cidg-markets-hero .cidg-markets-kicker,
-#main-content .cidg-market-number{color:#765c36}
-#main-content .cidg-markets-close .cidg-markets-kicker{color:#d9c4a0}
+#main-content .cidg-market-number{color:#1555d6}
+#main-content .cidg-markets-close .cidg-markets-kicker{color:#a7bde1}
 #main-content .cidg-readable-card{background:#f5f7fa}
 #main-content .cidg-readable-link{color:#244b75}
 #main-content .cidg-readable-cta{background:#23364f;color:#fff}
 #main-content .cidg-readable-cta:hover{background:#15243b}
-#main-content .gic-root{background:#10131a;border-radius:12px;padding:clamp(1rem,3vw,2rem)}
+#main-content .gic-root{background:#071225;border-radius:12px;padding:clamp(1rem,3vw,2rem)}
 #main-content .gic-root h1{color:#f4f4f0}
 #main-content .cidg-framework-qualification{opacity:1}
 #main-content .cidg-readable-card .text-ink-muted{color:#535e6e!important}
@@ -221,3 +221,68 @@
  #main-content .cidg-ecosystem-hero h1 {font-size:clamp(1.85rem,7vw,2.6rem)!important;max-width:28ch}
  .cidg-platinum-header.cidg-unified-header {min-height:64px}
 }
+
+/* Split Orbit sitewide palette. Contrast pairs are scoped by surface. */
+.cidg-platinum-site{
+  --brand-navy:#071225;--brand-ink:#142033;--brand-platinum:#dce5f1;
+  --brand-white:#f7f9fc;--brand-sapphire:#1555d6;--brand-bright:#20b8ff;
+  --site-heading:var(--brand-ink);--site-copy:#42546c;
+  --experience-accent:var(--brand-sapphire);
+  --platinum-ink:var(--brand-ink);--platinum-copy:var(--site-copy);
+  --platinum-night:var(--brand-navy);--platinum-mist:var(--brand-white);
+  --platinum-metal:var(--brand-sapphire);--platinum-bright:var(--brand-platinum)
+}
+.cidg-platinum-site>.cidg-platinum-main{background:var(--brand-white);color:var(--brand-ink)}
+.cidg-platinum-header .cidg-platinum-menu,.cidg-platinum-header .cidg-nav-dropdown-panel{background:#071225!important}
+.cidg-platinum-header .cidg-platinum-menu-button{background:#0f1d34;border-color:#7486a0}
+.cidg-platinum-header .cidg-platinum-menu a:hover,.cidg-platinum-header .cidg-platinum-desktop-nav a:hover{color:#20b8ff!important}
+.cidg-platinum-header a:focus-visible,.cidg-platinum-header button:focus-visible,.cidg-platinum-footer a:focus-visible{outline:2px solid #20b8ff;outline-offset:3px}
+#main-content .cidg-ecosystem-hero h1{max-width:none;text-wrap:pretty}
+@media(min-width:1000px){
+ #main-content .cidg-ecosystem-hero h1{white-space:nowrap;font-size:clamp(2.1rem,3.35vw,3.15rem)!important}
+}
+#main-content .cidg-platinum-primary,#main-content .advisory-primary,#main-content .cidg-contact-form button[type=submit],#main-content .advisory-form button[type=submit],#main-content .cidg-readable-cta{
+ background:#1555d6!important;border-color:#1555d6!important;color:#fff!important
+}
+#main-content .cidg-platinum-primary:hover,#main-content .advisory-primary:hover,#main-content .cidg-contact-form button[type=submit]:hover,#main-content .advisory-form button[type=submit]:hover,#main-content .cidg-readable-cta:hover{
+ background:#1146b0!important;border-color:#1146b0!important;color:#fff!important
+}
+#main-content .cidg-platinum-primary:focus-visible,#main-content .advisory-primary:focus-visible{
+ outline:2px solid #20b8ff;outline-offset:4px;box-shadow:0 0 0 2px #071225
+}
+#main-content .cidg-contact-form :is(input,textarea,select),#main-content .advisory-form :is(input,textarea,select){border-color:#7486a0!important}
+#main-content .cidg-contact-form :is(input,textarea,select):focus,#main-content .advisory-form :is(input,textarea,select):focus{border-color:#1555d6!important;outline:2px solid #1555d6!important;outline-offset:2px}
+#main-content :is(.cidg-resources-grid,.advisory-inline-links,.cidg-framework-next,.cidg-journey-support,.cidg-platinum-ecosystem,.cidg-readable-card) a:not(.cidg-readable-cta){
+ color:#1555d6;text-decoration:underline;text-underline-offset:.2em
+}
+#main-content :is(.cidg-resources-engage,.cidg-markets-close,.cidg-platinum-closing){background:#071225!important;color:#f7f9fc}
+#main-content :is(.cidg-resources-engage,.cidg-markets-close,.cidg-platinum-closing) h2{color:#f7f9fc!important}
+#main-content :is(.cidg-resources-engage,.cidg-markets-close,.cidg-platinum-closing) p{color:#dce5f1!important}
+#main-content :is(.cidg-resources-engage,.cidg-markets-close) a:not(.cidg-platinum-primary){
+ color:#20b8ff!important;text-decoration:underline;text-underline-offset:.2em
+}
+#main-content .cidg-markets-close .cidg-markets-kicker,#main-content .cidg-platinum-closing .cidg-platinum-kicker{color:#20b8ff!important}
+.cidg-brand-diagram{margin:0;min-width:0;padding:clamp(1.1rem,3vw,2rem);border:1px solid #b7c8df;border-radius:14px;background:#f7f9fc;color:#142033}
+.cidg-brand-diagram .cidg-brand-diagram-kicker{color:#1555d6;text-transform:uppercase;letter-spacing:.09em;font-size:.82rem;font-weight:750;margin:0 0 1.1rem}
+.cidg-brand-diagram dl{margin:0;display:grid;gap:.7rem}
+.cidg-brand-diagram dl>div{border-left:3px solid #1555d6;padding:.65rem .8rem;border-radius:0 .35rem .35rem 0;background:#dce5f1}
+.cidg-brand-diagram dt{font-weight:700;color:#142033}
+.cidg-brand-diagram dd{margin:.15rem 0 0;color:#42546c;font-size:.93rem;line-height:1.5}
+.cidg-brand-diagram-wide{margin:0 var(--site-inset)}
+.cidg-brand-diagram-wide dl{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:860px){.cidg-brand-diagram-wide dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.cidg-brand-diagram-wide dl{grid-template-columns:1fr}}
+/* Pair accents with the actual surface computed for these sections. */
+#main-content .cidg-governed-path li strong{color:#142033}
+#main-content .cidg-platinum-ecosystem a,#main-content .cidg-platinum-ecosystem .cidg-journey-support a{color:#20b8ff!important}
+#main-content .cidg-home-page>section.cidg-ecosystem-hero{padding-block:clamp(1.5rem,3.25vw,3rem)}
+.cidg-split-lockup{mix-blend-mode:lighten}
+.cidg-platinum-header .cidg-platinum-desktop-nav{background:transparent!important}
+/* Keep labels readable while entering the page and on sapphire-filled controls. */
+#main-content .cidg-framework-page :is(.cidg-framework-statement,.cidg-framework-next){animation:none!important;opacity:1!important;transform:none!important}
+#main-content .cidg-framework-page :is(.cidg-framework-statement,.cidg-framework-next)>*{animation:none!important;opacity:1!important;transform:none!important}
+#main-content .cidg-framework-page .cidg-framework-statement h2{color:#142033!important}
+#main-content .cidg-framework-page .cidg-framework-statement :is(p,span,blockquote){color:#42546c!important}
+#main-content .cidg-framework-page .cidg-framework-statement strong{color:#142033!important}
+#main-content .cidg-framework-page .cidg-framework-next p{color:#42546c!important}
+#main-content .bg-accent{color:#fff!important}

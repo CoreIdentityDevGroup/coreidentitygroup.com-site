@@ -10,29 +10,29 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Carbon surfaces (warm near-black)
+        // Navy surfaces
         carbon: {
-          DEFAULT: '#0B0B0C', // page background
-          panel:   '#16161A', // cards / panels
-          raised:  '#1F2024', // raised / hover surfaces
+          DEFAULT: '#071225', // page background
+          panel:   '#0F1D34', // cards / panels
+          raised:  '#182A46', // raised / hover surfaces
         },
         // Ink (text)
         ink: {
-          DEFAULT:   '#ECEBE8', // primary
-          secondary: '#9C9A95', // secondary
-          muted:     '#6E6C66', // muted / captions
+          DEFAULT:   '#F7F9FC', // primary
+          secondary: '#A9B9CE', // secondary
+          muted:     '#7486A0', // muted / captions
         },
         // Hairline borders
         line: 'rgba(255,255,255,0.09)',
         // Platinum (quiet label accent — token defined for future use)
-        platinum: '#C5CAD6',
-        // Primary brand accent (blue) — replaces the retired Heritage Gold accent
+        platinum: '#DCE5F1',
+        // Sapphire on light surfaces; bright blue on dark surfaces
         accent: {
-          DEFAULT: '#6E84A3',
-          strong:  '#4b5e79',
+          DEFAULT: '#1555D6',
+          strong:  '#1146B0',
           purple: {
-            DEFAULT: '#A78BDA',
-            strong:  '#6d3cc5',
+            DEFAULT: '#20B8FF',
+            strong:  '#1555D6',
           },
         },
       },

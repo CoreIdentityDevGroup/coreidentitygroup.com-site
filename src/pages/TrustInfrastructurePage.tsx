@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { Helmet } from "react-helmet-async";
-import InstitutionalVisual from "../components/InstitutionalVisual";
 
 // CIDG_CONTENT_ALIGNMENT_V730_R9
 export function TrustInfrastructurePage() {
@@ -42,8 +41,14 @@ export function TrustInfrastructurePage() {
         <p>Institutional authority and its constraints must remain connected to execution. Governance therefore has to operate through the execution lifecycle—not only through policy, approvals, or retrospective review.</p>
       </section>
 
-      <div className="cidg-trust-production-stage" aria-label="Institutional control">
-        <InstitutionalVisual src="/images/visuals/institutional-control-3d-production.png" alt="Institutional control remains continuous through Intelligence, Assurance, Trust and Governed Execution." className="cidg-trust-production-visual" />
+      <div className="cidg-brand-diagram cidg-brand-diagram-wide" aria-label="Four functions of Trust Infrastructure">
+        <p className="cidg-brand-diagram-kicker">Four functions, one connection to authority</p>
+        <dl>
+          <div><dt>Governance</dt><dd>Sets authority and limits.</dd></div>
+          <div><dt>Intelligence</dt><dd>Provides the context to apply them.</dd></div>
+          <div><dt>Assurance</dt><dd>Evaluates the evidence.</dd></div>
+          <div><dt>Trust</dt><dd>Keeps the work connected to accountable authority.</dd></div>
+        </dl>
       </div>
 
       <section className="cidg-framework-behaviors">

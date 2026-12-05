@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { Helmet } from "react-helmet-async";
-import InstitutionalVisual from "../components/InstitutionalVisual";
 
 // CIDG_CONTENT_ALIGNMENT_V730_R6
 export function GovernanceEcosystemPage() {
@@ -23,13 +22,14 @@ export function GovernanceEcosystemPage() {
         </p>
         </div>
 
-      <div className="cidg-alpha-stage cidg-alpha-stage--ecosystem" aria-label="The Governance Ecosystem">
-        <InstitutionalVisual
-          src="/images/visuals/governance-ecosystem-optimized.webp"
-          alt="Diagram connecting Trust Infrastructure, Autonomous Execution Governance, and the Institutional Chain of Legitimacy to governed execution."
-          className="cidg-alpha-visual cidg-alpha-visual--ecosystem"
-        />
-      </div>
+        <aside className="cidg-brand-diagram" aria-label="Governance Ecosystem, architecture and outcome">
+          <p className="cidg-brand-diagram-kicker">Architecture</p>
+          <dl>
+            <div><dt>Trust Infrastructure for Autonomous Execution</dt><dd>Carries institutional authority and its limits into the work.</dd></div>
+            <div><dt>Autonomous Execution Governance</dt><dd>Applies authority at the point an agent attempts to act.</dd></div>
+            <div><dt>Institutional Chain of Legitimacy</dt><dd>Links the authority granted, the action taken and the evidence available to verify it.</dd></div>
+          </dl>
+        </aside>
       </section>
 
       {/* CIDG_V716B_ECOSYSTEM_INTERPRETATION */}

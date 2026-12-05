@@ -13,7 +13,7 @@ export default function HomePage() {
       
       <section className="cidg-ecosystem-hero" aria-labelledby="cidg-platinum-title">
         <div className="cidg-ecosystem-hero-copy">
-          <h1 id="cidg-platinum-title">CoreIdentity: Governed AI Operations</h1>
+          <h1 id="cidg-platinum-title">Governed AI Operations</h1>
           <p className="cidg-ecosystem-lead">We build AI workforces that operate within the authority you grant.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link to="/advisory/engage" className="cidg-platinum-primary">Talk to our advisory team <span aria-hidden="true">→</span></Link>
