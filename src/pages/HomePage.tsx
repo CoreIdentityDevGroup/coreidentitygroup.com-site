@@ -28,6 +28,16 @@ export default function HomePage() {
           </ol>
         </section>
       </section>
+      <section className="cidg-home-security" aria-labelledby="home-security-title">
+        <div>
+          <p className="cidg-platinum-kicker">Security &amp; Assurance</p>
+          <h2 id="home-security-title">Security for AI that acts.</h2>
+        </div>
+        <div>
+          <p>CoreIdentity verifies agent identity, checks permission before governed actions go through, and signs audit evidence so changes can be detected. Post-quantum cryptography helps protect agent credentials, selected records, and exchanged data.</p>
+          <Link to="/trust-infrastructure" hash="security-assurance">Explore Security &amp; Assurance <span aria-hidden="true">→</span></Link>
+        </div>
+      </section>
       <section className="cidg-platinum-shift cidg-journey cidg-brand-positioning" aria-labelledby="authority-title">
         <h2 id="authority-title">Delegating Work Doesn’t Delegate Authority</h2>
         <dl className="cidg-brand-pillars">

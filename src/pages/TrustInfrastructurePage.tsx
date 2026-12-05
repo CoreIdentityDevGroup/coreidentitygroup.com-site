@@ -75,11 +75,22 @@ export function TrustInfrastructurePage() {
         <p>On a supported path, the authorization decision records whether the agent was allowed to act. The tool response records what the tool reported. If the connected system can independently confirm the result, that confirmation is captured separately. If it cannot, the outcome remains unverified.</p>
       </section>
 
+      <section className="cidg-framework-behaviors scroll-mt-28" id="security-assurance" aria-labelledby="security-assurance-title">
+        <p className="cidg-framework-kicker">Security &amp; Assurance</p>
+        <h2 id="security-assurance-title">Security for AI that acts.</h2>
+        <p>Knowing which agent is acting is not the same as knowing what it is allowed to do. CoreIdentity’s Trust Infrastructure keeps identity, authorization, and evidence separate so organizations can delegate work while retaining control.</p>
+        <dl className="cidg-framework-definition-list">
+          <div><dt>Agent identity</dt><dd>Signed agent certificates let connected services verify an agent’s identity. A credential identifies the agent; it does not grant permission to act.</dd></div>
+          <div><dt>Authorization before action</dt><dd>The Semantic Authorization Layer checks proposed actions on governed workflows against the authority the organization granted. Permissions can be limited by action, resource, and time. Actions outside those limits are blocked or routed for human review, and operators can revoke authority to prevent further governed actions.</dd></div>
+          <div><dt>Audit evidence</dt><dd>CoreIdentity distinguishes the authority granted, the action taken, and the outcome confirmed by the connected system. Signed audit roots make changes to the records they cover detectable.</dd></div>
+        </dl>
+      </section>
+
       <section className="cidg-framework-behaviors scroll-mt-28" id="post-quantum-hardening" aria-labelledby="post-quantum-hardening-title">
         <p className="cidg-framework-kicker">Cryptographic assurance</p>
         <h2 id="post-quantum-hardening-title">Post-Quantum Hardening</h2>
-        <p>CoreIdentity has implemented three post-quantum protections in software: ML-DSA-65 for agent certificates and signed audit roots, SLH-DSA-128s for signing selected catalog records, and ML-KEM-768 for establishing keys that protect exchanged data.</p>
-        <p><strong>What we verified:</strong> In a live diagnostic, we verified a registered agent certificate and rejected an altered copy. That check confirmed the certificate verification behavior, not coverage across every deployment.</p>
+        <p>CoreIdentity implements three post-quantum protections in software: ML-DSA-65 for agent certificates and signed audit roots, SLH-DSA-128s for signing selected catalog records, and ML-KEM-768 for establishing keys used to protect exchanged data.</p>
+        <p>CoreIdentity designs for changes in keys and algorithms without losing the ability to read and verify historical records.</p>
       </section>
 
       <section className="cidg-framework-next">

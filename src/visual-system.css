@@ -222,6 +222,20 @@
  .cidg-platinum-header.cidg-unified-header {min-height:64px}
 }
 
+/* Compact assurance bridge between the workflow and the homepage narrative. */
+#main-content .cidg-home-page>section.cidg-home-security {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);
+  align-items:center;gap:clamp(.65rem,3.5vw,3rem);
+  padding-block:clamp(1.15rem,2.45vw,2rem);
+  border-block:1px solid #dce5f1;background:#eef3fa;color:#142033;
+}
+.cidg-home-security h2 {margin:0;color:#142033;font-size:clamp(1.45rem,3.2vw,2.15rem);line-height:1.16}
+.cidg-home-security p {margin:0 0 .45rem;line-height:1.55}
+#main-content .cidg-home-security .cidg-platinum-kicker {color:#1555d6}
+#main-content .cidg-home-security a {color:#1555d6;font-weight:700;text-decoration:underline;text-underline-offset:.2em}
+#main-content .cidg-home-security a:focus-visible {outline:2px solid #1555d6;outline-offset:3px}
+@media(max-width:760px) {#main-content .cidg-home-page>section.cidg-home-security {grid-template-columns:minmax(0,1fr)}}
+
 /* Split Orbit sitewide palette. Contrast pairs are scoped by surface. */
 .cidg-platinum-site{
   --brand-navy:#071225;--brand-ink:#142033;--brand-platinum:#dce5f1;
