@@ -50,9 +50,7 @@ export function Header() {
   return (
     <header className="cidg-platinum-header cidg-unified-header" ref={headerRef}>
       <Link to="/" className="cidg-website-banner" aria-label="CoreIdentity home">
-        <img className="cidg-header-emblem" src="/images/brand/coreidentity-logo-optimized.webp" width="80" height="80" alt="" aria-hidden="true" decoding="async" />
-        <span className="cidg-live-wordmark"><strong>COREIDENTITY</strong></span>
-        <svg className="cidg-live-tagline" viewBox="0 0 400 18" role="img" aria-label="Making Autonomy Trustworthy"><text x="0" y="14" textLength="400" lengthAdjust="spacing">MAKING AUTONOMY TRUSTWORTHY</text></svg>
+        <img className="cidg-split-lockup" src="/images/brand/split-orbit-lockup.webp" width="720" height="220" alt="" decoding="async" />
       </Link>
       <div className="cidg-platinum-masthead">
 

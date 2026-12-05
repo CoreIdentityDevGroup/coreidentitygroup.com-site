@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { Helmet } from "react-helmet-async";
-import InstitutionalVisual from "../components/InstitutionalVisual";
 
 export default function HomePage() {
   return (
@@ -11,19 +10,23 @@ export default function HomePage() {
 
 
       </Helmet>
-      {/* ADVISORY_FIRST_HERO_20260909 */}
+      
       <section className="cidg-ecosystem-hero" aria-labelledby="cidg-platinum-title">
         <div className="cidg-ecosystem-hero-copy">
-          <p className="cidg-ecosystem-eyebrow">CoreIdentity · Making Autonomy Trustworthy</p>
-          <h1 id="cidg-platinum-title">CoreIdentity: <br />Governed AI Operations</h1>
+          <h1 id="cidg-platinum-title">CoreIdentity: Governed AI Operations</h1>
           <p className="cidg-ecosystem-lead">We build AI workforces that operate within the authority you grant.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link to="/advisory/engage" className="cidg-platinum-primary">Talk to our advisory team <span aria-hidden="true">→</span></Link>
             <a href="#governed-workflow" className="font-semibold text-ink underline underline-offset-4">See a governed workflow <span aria-hidden="true">→</span></a>
           </div>
         </div>
-        <div className="cidg-ecosystem-hero-art">
-          <InstitutionalVisual src="/images/visuals/trust-infrastructure-3d.webp" alt="The institutional control foundation supporting CoreIdentity’s transformation journey." className="cidg-ecosystem-hero-image" priority />
+        <div className="cidg-governed-path">
+          <p className="cidg-governed-path-title">How governed work happens</p>
+          <ol>
+            <li><span aria-hidden="true">01</span><div><strong>Set the limits</strong><p>Decide what the agent can do and what people still approve.</p></div></li>
+            <li><span aria-hidden="true">02</span><div><strong>Put the agent to work</strong><p>Check authority when the agent attempts an action.</p></div></li>
+            <li><span aria-hidden="true">03</span><div><strong>Verify the outcome</strong><p>Confirm the result in the connected system when it can be verified.</p></div></li>
+          </ol>
         </div>
       </section>
       <section className="cidg-platinum-shift cidg-journey cidg-brand-positioning" aria-labelledby="authority-title">

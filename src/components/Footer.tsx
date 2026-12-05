@@ -6,11 +6,8 @@ export default function Footer() {
     <footer className="cidg-platinum-footer">
       <div className="cidg-platinum-footer-grid">
         <div className="cidg-platinum-footer-brand">
-          <Link to="/" className="cidg-platinum-footer-lockup">
-            <span className="cidg-platinum-footer-mark">
-              <img src="/images/brand/coreidentity-logo-optimized.webp" width="1254" height="1254" loading="lazy" alt="" />
-            </span>
-            <span><strong>COREIDENTITY</strong></span>
+          <Link to="/" className="cidg-platinum-footer-lockup" aria-label="CoreIdentity home">
+            <img className="cidg-split-lockup" src="/images/brand/split-orbit-lockup.webp" width="720" height="220" loading="lazy" alt="" />
           </Link>
 
           <p>

@@ -190,3 +190,34 @@
 #main-content .gic-root h1{color:#f4f4f0}
 #main-content .cidg-framework-qualification{opacity:1}
 #main-content .cidg-readable-card .text-ink-muted{color:#535e6e!important}
+
+
+/* Split Orbit preview: keep technical illustrations on architecture pages. */
+.cidg-platinum-header.cidg-unified-header,.cidg-platinum-footer {background:#071225!important}
+.cidg-platinum-header.cidg-unified-header {min-height:76px;padding-block:10px}
+.cidg-platinum-header.cidg-unified-header::before {content:none}
+.cidg-platinum-header .cidg-website-banner {display:block;line-height:0}
+.cidg-split-lockup {display:block;width:clamp(154px,19vw,214px);height:auto;mix-blend-mode:screen}
+.cidg-platinum-footer .cidg-split-lockup {width:174px;max-width:100%}
+.cidg-platinum-header .cidg-platinum-desktop-nav {margin-right:0}
+#main-content .cidg-ecosystem-hero {padding:clamp(1.6rem,4vw,3.25rem) var(--site-inset);gap:clamp(1.25rem,3.5vw,3.1rem);grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#f7f9fc}
+#main-content .cidg-ecosystem-hero h1 {margin:.05em 0 .32em;color:#142033;max-width:23ch;line-height:1.1}
+#main-content .cidg-ecosystem-hero .cidg-ecosystem-lead {margin:0 0 1.15rem;color:#142033}
+#main-content .cidg-ecosystem-hero .cidg-platinum-primary {background:#1555d6!important;border-color:#1555d6!important;color:white!important}
+#main-content .cidg-ecosystem-hero .cidg-platinum-primary:hover {background:#1146b0!important;border-color:#1146b0!important;color:white!important}
+#main-content .cidg-ecosystem-hero a:not(.cidg-platinum-primary) {color:#1555d6;text-decoration:underline}
+#main-content .cidg-ecosystem-hero a:focus-visible {outline:3px solid #1555d6;outline-offset:4px}
+.cidg-governed-path {background:white;border:1px solid #c4d2e5;border-radius:14px;padding:clamp(.95rem,2.2vw,1.6rem);color:#142033}
+.cidg-governed-path-title {font-size:.8rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase;margin:0 0 .85rem;color:#1555d6}
+.cidg-governed-path ol {list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.cidg-governed-path li {display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.75rem;align-items:start}
+.cidg-governed-path li+li {border-top:1px solid #dce5f1;padding-top:.6rem}
+.cidg-governed-path li>span {display:grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:#dce5f1;color:#142033;font-size:.75rem;font-weight:750}
+.cidg-governed-path li:nth-child(2)>span {background:#1555d6;color:#fff}
+.cidg-governed-path li strong {font-size:1rem;line-height:1.35;display:block}
+.cidg-governed-path li p {font-size:.9rem;line-height:1.42;margin:.14rem 0 0;color:#35455d}
+@media(max-width:760px) {
+ #main-content .cidg-ecosystem-hero {grid-template-columns:minmax(0,1fr);align-items:start}
+ #main-content .cidg-ecosystem-hero h1 {font-size:clamp(1.85rem,7vw,2.6rem)!important;max-width:28ch}
+ .cidg-platinum-header.cidg-unified-header {min-height:64px}
+}
