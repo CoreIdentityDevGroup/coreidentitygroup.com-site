@@ -17,17 +17,16 @@ export default function HomePage() {
           <p className="cidg-ecosystem-lead">We build AI workforces that operate within the authority you grant.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link to="/advisory/engage" className="cidg-platinum-primary">Talk to our advisory team <span aria-hidden="true">→</span></Link>
-            <a href="#governed-workflow" className="font-semibold text-ink underline underline-offset-4">See a governed workflow <span aria-hidden="true">→</span></a>
           </div>
         </div>
-        <div className="cidg-governed-path">
-          <p className="cidg-governed-path-title">How governed work happens</p>
+        <section id="governed-workflow" className="cidg-governed-path" aria-label="Illustrative invoice workflow">
+          <p className="cidg-governed-path-title">Illustrative workflow · Invoice review</p>
           <ol>
-            <li><span aria-hidden="true">01</span><div><strong>Set the limits</strong><p>Decide what the agent can do and what people still approve.</p></div></li>
-            <li><span aria-hidden="true">02</span><div><strong>Put the agent to work</strong><p>Check authority when the agent attempts an action.</p></div></li>
-            <li><span aria-hidden="true">03</span><div><strong>Verify the outcome</strong><p>Confirm the result in the connected system when it can be verified.</p></div></li>
+            <li><span aria-hidden="true">01</span><div><strong>Set the limits</strong><p>Let the agent route an incomplete invoice for review. Payment approval stays with people.</p></div></li>
+            <li><span aria-hidden="true">02</span><div><strong>Route it. Don’t pay it.</strong><p>The workflow allows the agent to create the review task and blocks a payment attempt.</p></div></li>
+            <li><span aria-hidden="true">03</span><div><strong>Verify the outcome</strong><p>Confirm the task exists in the finance work queue. Without that confirmation, the result stays unverified.</p></div></li>
           </ol>
-        </div>
+        </section>
       </section>
       <section className="cidg-platinum-shift cidg-journey cidg-brand-positioning" aria-labelledby="authority-title">
         <h2 id="authority-title">Delegating Work Doesn’t Delegate Authority</h2>
@@ -37,16 +36,6 @@ export default function HomePage() {
           <div><dt>How</dt><dd>We help you decide which work to delegate, which decisions stay with people, and how to put those rules into effect before the workforce goes live.</dd></div>
         </dl>
         <p className="cidg-brand-close"><strong>You set the limits. We enforce them as your agents work and let you verify what they did under your authority.</strong></p>
-      </section>
-      <section id="governed-workflow" className="cidg-platinum-shift cidg-journey cidg-brand-workflow" aria-labelledby="workflow-title">
-        <p className="cidg-platinum-kicker">Illustrative example · Not a customer deployment</p>
-        <h2 id="workflow-title">An agent can route an invoice. It can’t pay it.</h2>
-        <p className="cidg-journey-intro">A finance team wants invoices with missing information routed faster. Here’s how it could delegate that work without granting payment authority.</p>
-        <ol className="cidg-brand-pillars cidg-workflow-steps">
-          <li><p className="cidg-platinum-kicker">01 · Decide what to delegate</p><h3>Set the limits.</h3><p>Allow the agent to send an incomplete invoice to a reviewer. Keep payment approval and changes to supplier bank details with people.</p></li>
-          <li><p className="cidg-platinum-kicker">02 · Govern each action</p><h3>Allow the route. Stop the payment.</h3><p>The authorization check allows the review task. If the agent tries to release a payment through the governed workflow, the check denies it.</p></li>
-          <li><p className="cidg-platinum-kicker">03 · Verify the result</p><h3>Check the business system.</h3><p>A separate read confirms the review task exists in the work queue. If a supported system can’t confirm the result, it stays unverified.</p></li>
-        </ol>
       </section>
       <section className="cidg-platinum-ecosystem" aria-labelledby="start-title">
         <div>
